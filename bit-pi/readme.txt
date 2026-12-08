@@ -2,9 +2,9 @@
 Contributors: bitpressadmin
 Tags: Automation, Google Sheets, AI Agent, ChatGPT, Webhooks
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.34.1
+Stable tag: 1.35.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -510,6 +510,32 @@ For full details on what data is sent, when it is sent, and each service's Terms
 [Complete External Services Documentation](https://github.com/Bit-Apps-Pro/bit-pi-wordpress-plugin/blob/main/external-services.md)
 
 == Changelog ==
+
+= v1.35.0 (Dec 09, 2026) =
+
+* **Triggers (119)**:
+  * MotoPress Appointment Booking (20)
+  * The Events Calendar (17)
+  * Booknetic (13)
+  * Maileroo (13)
+  * VikRentCar (12)
+  * Salon Booking System (11)
+  * Quiz And Survey Master (QSM) (10)
+  * EmailOctopus (09)
+  * SureContact (08)
+  * Easy Appointments (06)
+
+* **Actions (347)**:
+  * SureContact (83)
+  * Booknetic (66)
+  * Maileroo (57)
+  * EmailOctopus (24)
+  * Easy Appointments (23)
+  * MotoPress Appointment Booking (23)
+  * Salon Booking System (23)
+  * The Events Calendar (19)
+  * Quiz And Survey Master (QSM) (15)
+  * VikRentCar (14)
 
 = v1.34.1 (Nov 24, 2026) =
 

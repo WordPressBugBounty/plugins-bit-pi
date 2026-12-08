@@ -18,8 +18,7 @@ class Body
         // phpcs:disable WordPress.Security.EscapeOutput.HeredocOutputNotEscaped
 
         $allowedTags = [
-            'noscript' => [],
-            'div'      => [
+            'div' => [
                 'id'    => [],
                 'style' => []
             ],
@@ -33,10 +32,13 @@ class Body
             'p' => [],
         ];
 
+        // WP 7.2+ wp_kses() drops everything from an opening <noscript> onward, so print it outside kses.
+        // phpcs:ignore Generic.PHP.ForbiddenFunctions.FoundWithAlternative
+        echo '<noscript>You need to enable JavaScript to run this app.</noscript>';
+
         // phpcs:ignore Generic.PHP.ForbiddenFunctions.FoundWithAlternative
         echo wp_kses(
-            "<noscript>You need to enable JavaScript to run this app.</noscript>
-      <div id=bit-apps-root>
+            "<div id=bit-apps-root>
         <div
           style=display:flex;flex-direction:column;justify-content:center;align-items:center;height:90vh;font-family:Tahoma, Geneva, Verdana, sans-serif;>
           <img alt=app-logo class=bit-logo width=70 src={$assetURI}/logo.svg>
