@@ -27025,6 +27025,10 @@ return [
 
     'Custom User Password' => __('Custom User Password', 'bit-pi'),
 
+    'Logs the new user in right after creation. Works only when a form on this site triggers the flow and Background Process is turned off in the flow settings. Never applies to editor or admin roles.' => __('Logs the new user in right after creation. Works only when a form on this site triggers the flow and Background Process is turned off in the flow settings. Never applies to editor or admin roles.', 'bit-pi'),
+
+    'Log In User Automatically' => __('Log In User Automatically', 'bit-pi'),
+
     'User Meta Field Map' => __('User Meta Field Map', 'bit-pi'),
 
     'Show User Meta Field Mapping' => __('Show User Meta Field Mapping', 'bit-pi'),

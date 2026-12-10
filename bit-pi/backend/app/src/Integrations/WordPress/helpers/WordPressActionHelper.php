@@ -7,6 +7,7 @@ use BitApps\Pi\Helpers\Utility;
 use BitApps\Pi\Model\FlowNode;
 use BitApps\Pi\src\Integrations\WpActionHookListener\WpActionHookListener;
 use WP_Roles;
+use WP_User;
 
 // Prevent direct script access
 if (!defined('ABSPATH')) {
@@ -431,6 +432,36 @@ class WordPressActionHelper
     }
 
     /**
+     * Log in a user the flow has just created, in the visitor's own browser.
+     *
+     * The auth cookie only reaches the browser that made the current request, so this
+     * runs only when the flow executes inside a visitor's front-end request (e.g. a site
+     * form submitted with the flow's background process turned off). It never logs in
+     * over a cron run, the background queue, the plugin's own REST endpoints (webhooks,
+     * MCP), an existing session, or an account with editing/admin capabilities.
+     *
+     * @param int $userId ID returned by wp_insert_user() in this same run
+     *
+     * @return array{logged_in: bool, message: string}
+     */
+    public static function loginCreatedUser(int $userId): array
+    {
+        $user = get_user_by('id', $userId);
+        $skipReason = self::getAutoLoginSkipReason($user);
+
+        if ($skipReason !== null) {
+            return ['logged_in' => false, 'message' => $skipReason];
+        }
+
+        wp_set_current_user($userId);
+        wp_set_auth_cookie($userId, false, is_ssl());
+
+        do_action('wp_login', $user->user_login, $user);
+
+        return ['logged_in' => true, 'message' => __('User logged in.', 'bit-pi')];
+    }
+
+    /**
      * Validate required input.
      */
     public static function validateUserCreateInput(array $data, array $payload): ?array
@@ -503,5 +534,48 @@ class WordPressActionHelper
         ];
 
         return $triggers;
+    }
+
+    /**
+     * Explain why auto-login cannot run in the current request, or null when it can.
+     *
+     * @param false|WP_User $user
+     */
+    private static function getAutoLoginSkipReason($user): ?string
+    {
+        if (!$user) {
+            return __('Auto login skipped: user not found.', 'bit-pi');
+        }
+
+        if (user_can($user, 'edit_others_posts') || user_can($user, 'edit_users') || user_can($user, 'manage_options')) {
+            return __('Auto login skipped: not allowed for users with editor or admin capabilities.', 'bit-pi');
+        }
+
+        if (is_user_logged_in()) {
+            return __('Auto login skipped: someone is already logged in.', 'bit-pi');
+        }
+
+        if (wp_doing_cron() || (defined('WP_CLI') && WP_CLI)) {
+            return __('Auto login skipped: the flow is not running in a visitor request.', 'bit-pi');
+        }
+
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only check of the AJAX action name.
+        $ajaxAction = isset($_REQUEST['action']) ? sanitize_key(wp_unslash($_REQUEST['action'])) : '';
+
+        if (wp_doing_ajax() && str_starts_with($ajaxAction, Config::VAR_PREFIX)) {
+            return __('Auto login skipped: turn off Background Process for this flow.', 'bit-pi');
+        }
+
+        $restRoute = isset($GLOBALS['wp']->query_vars['rest_route']) ? (string) $GLOBALS['wp']->query_vars['rest_route'] : '';
+
+        if (str_starts_with($restRoute, '/' . Config::SLUG . '/')) {
+            return __('Auto login skipped: not available for webhook or API triggers.', 'bit-pi');
+        }
+
+        if (headers_sent()) {
+            return __('Auto login skipped: response headers were already sent.', 'bit-pi');
+        }
+
+        return null;
     }
 }

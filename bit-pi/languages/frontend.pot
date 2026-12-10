@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Tue Dec 08 2026 18:59:56 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Thu Dec 10 2026 11:26:48 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1670,7 +1670,7 @@ msgstr ""
 #: frontend/src/services/machines/woodpecker/updateProspect.woodpecker.machine.pro.ts:85
 #: frontend/src/services/machines/wordPress/createNewPost.wordPress.machine.free.ts:246
 #: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:61
-#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:119
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:133
 #: frontend/src/services/machines/wordPress/updateExistingPost.wordPress.machine.free.ts:253
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:38
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:66
@@ -8242,7 +8242,7 @@ msgstr ""
 #: frontend/src/services/machines/wooCommerce/updateProductVariation.wooCommerce.machine.free.ts:202
 #: frontend/src/services/machines/wordPress/createNewPost.wordPress.machine.free.ts:233
 #: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:47
-#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:106
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:120
 #: frontend/src/services/machines/wordPress/updateExistingPost.wordPress.machine.free.ts:240
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:24
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:53
@@ -27455,7 +27455,7 @@ msgstr ""
 #: frontend/src/services/machines/nextCrm/setContactMeta.nextCrm.machine.pro.ts:30
 #: frontend/src/services/machines/wooCommerce/addOrUpdateOrderMeta.wooCommerce.machine.free.ts:28
 #: frontend/src/services/machines/wooCommerce/getOrderMetadataByMetaKey.wooCommerce.machine.free.ts:26
-#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:111
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:125
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:58
 #: frontend/src/services/machines/wordPress/updateUserMetadata.wordPress.machine.free.ts:27
 #: frontend/src/services/machines/wpActivityLog/commonMachines/metaKey.wpActivityLog.machine.ts:15
@@ -71192,13 +71192,24 @@ msgstr ""
 msgid "Custom User Password"
 msgstr ""
 
-#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:127
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:108
+msgid ""
+"Logs the new user in right after creation. Works only when a form on this "
+"site triggers the flow and Background Process is turned off in the flow "
+"settings. Never applies to editor or admin roles."
+msgstr ""
+
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:112
+msgid "Log In User Automatically"
+msgstr ""
+
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:141
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:74
 #: frontend/src/services/machines/wordPress/updateUserMetadata.wordPress.machine.free.ts:43
 msgid "User Meta Field Map"
 msgstr ""
 
-#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:138
+#: frontend/src/services/machines/wordPress/createNewUser.wordPress.machine.free.ts:152
 #: frontend/src/services/machines/wordPress/updateUser.wordPress.machine.free.ts:85
 msgid "Show User Meta Field Mapping"
 msgstr ""

@@ -36,6 +36,7 @@ final class WordPressServices
         $userFields = $this->nodeInfoProvider->getFieldMapRepeaters('field-map.value', false, true, 'wordPressField', 'value');
         $autoPassword = $this->nodeInfoProvider->getFieldMapConfigs('is-auto-password-enabled.value') ?? false;
         $addMeta = $this->nodeInfoProvider->getFieldMapConfigs('show-user-meta-field.value');
+        $autoLogin = $this->nodeInfoProvider->getFieldMapConfigs('is-auto-login-enabled.value') ?? false;
         $userMeta = $this->nodeInfoProvider->getFieldMapRepeaters('user-meta-field-map.value', false, true, 'meta_key', 'value');
 
         $emailNotify = $fields['emailNotification'] ?? '';
@@ -68,7 +69,7 @@ final class WordPressServices
         $userData['role'] = $userRole;
 
         $userId = wp_insert_user($userData);
-        $payload['field_map'] = $userData;
+        $payload['field_map'] = array_diff_key($userData, ['user_pass' => true]);
 
         if (is_wp_error($userId)) {
             return WordPressActionHelper::response(__('Failed to create user.', 'bit-pi'), $payload, 400);
@@ -78,7 +79,13 @@ final class WordPressServices
 
         $this->sendEmailNotification($userId, $emailNotify);
 
-        return WordPressActionHelper::response(['user_id' => $userId, 'user_email' => $userData['user_email'] ?? ''], $payload);
+        $response = ['user_id' => $userId, 'user_email' => $userData['user_email'] ?? ''];
+
+        if ($autoLogin) {
+            $response['auto_login'] = WordPressActionHelper::loginCreatedUser($userId);
+        }
+
+        return WordPressActionHelper::response($response, $payload);
     }
 
     /**

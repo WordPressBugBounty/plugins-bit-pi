@@ -4,7 +4,7 @@ Tags: Automation, Google Sheets, AI Agent, ChatGPT, Webhooks
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.35.0
+Stable tag: 1.35.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -510,6 +510,15 @@ For full details on what data is sent, when it is sent, and each service's Terms
 [Complete External Services Documentation](https://github.com/Bit-Apps-Pro/bit-pi-wordpress-plugin/blob/main/external-services.md)
 
 == Changelog ==
+
+= v1.35.1 (Dec 10, 2026) =
+
+* **Improvements**:
+  * Added a Log In User Automatically option to WordPress's Create New User action.
+
+* **Fixes**:
+  * Fixed custom app action nodes opening with no fields to map.
+  * Fixed WordPress's Create New User action saving the new user's password in plain text in flow logs.
 
 = v1.35.0 (Dec 09, 2026) =
 

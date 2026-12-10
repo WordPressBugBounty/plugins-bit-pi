@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Bit Apps <developer@bitapps.pro>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-08T18:59:57+00:00\n"
-"Project-Id-Version: Bit Flows 1.35.0\n"
+"POT-Creation-Date: 2026-12-10T11:26:49+00:00\n"
+"Project-Id-Version: Bit Flows 1.35.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bit-pi\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
@@ -728,201 +728,233 @@ msgstr ""
 msgid "WooCommerce service not found for the given machine slug."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:45
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:46
 msgid "Failed to upload featured image."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:50
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:51
 msgid "Featured image data is required."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:54
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:55
 msgid "Invalid featured image attachment ID."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:58
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:59
 msgid "Failed to set post thumbnail."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:175
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:210
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:278
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:176
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:211
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:279
 msgid "Id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:179
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:214
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:254
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:282
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1559
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1599
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:180
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:215
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:255
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:283
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1566
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1606
 msgid "Taxonomy is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:183
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:218
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:184
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:219
 msgid "Not found"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:224
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:225
 msgid "Nothing to update."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:250
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:251
 msgid "Name is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:288
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:289
 msgid "Not found with provided id"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:439
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:461
+msgid "User logged in."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:470
 msgid "Email is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:443
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:474
 msgid "Username is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:447
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:478
 msgid "User already exists"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:59
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:547
+msgid "Auto login skipped: user not found."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:551
+msgid "Auto login skipped: not allowed for users with editor or admin capabilities."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:555
+msgid "Auto login skipped: someone is already logged in."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:559
+msgid "Auto login skipped: the flow is not running in a visitor request."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:566
+msgid "Auto login skipped: turn off Background Process for this flow."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:572
+msgid "Auto login skipped: not available for webhook or API triggers."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/helpers/WordPressActionHelper.php:576
+msgid "Auto login skipped: response headers were already sent."
+msgstr ""
+
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:60
 msgid "Password is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:63
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:300
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:64
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:307
 msgid "User Role is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:74
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:75
 msgid "Failed to create user."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:105
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:206
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:321
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:350
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:382
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:499
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:657
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:703
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1173
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:112
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:213
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:328
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:357
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:389
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:506
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:664
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:710
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1180
 msgid "User id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:111
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:386
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:118
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:393
 msgid "User not found with provided ID"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:125
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:132
 msgid "Failed to update user."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:130
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:137
 msgid "User updated successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:161
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:168
 msgid "User ID is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:166
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:173
 msgid "User email is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:171
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:235
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:178
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:242
 msgid "User not found with provided email"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:180
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:187
 msgid "User deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:212
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:219
 msgid "User not found with provided id"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:229
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1193
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:236
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1200
 msgid "User Email Address is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:258
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1979
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:265
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1986
 msgid "Field is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:262
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1983
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:269
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1990
 msgid "Field Value is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:269
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:276
 msgid "User not found with provided field & value"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:299
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:306
 msgid "Custom User Role is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:327
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:334
 msgid "User Metadata not found with provided id"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:354
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:361
 msgid "Meta Key Value is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:360
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:367
 msgid "User Metadata not found with provided id and meta key"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:414
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:448
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:621
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:421
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:455
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:628
 msgid "Role Name is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:418
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:425
 msgid "Role Display Name is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:422
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:429
 msgid "Role already exists."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:428
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:435
 msgid "Failed to create the role."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:452
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:591
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:631
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:459
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:598
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:638
 msgid "Role not found."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:457
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:464
 msgid "Role deleted successfully."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:503
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:578
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:510
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:585
 msgid "User role is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:507
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:582
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:514
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:589
 msgid "Custom user role is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:513
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:663
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:713
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:520
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:670
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:720
 #: pro/backend/app/src/Integrations/Badgeos/BadgeosService.php:42
 #: pro/backend/app/src/Integrations/BuddyBoss/Services/ActivityService.php:46
 #: pro/backend/app/src/Integrations/BuddyBoss/Services/ActivityService.php:174
@@ -973,334 +1005,334 @@ msgstr ""
 msgid "User not found."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:625
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:707
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:632
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:714
 msgid "Role capabilities are required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:751
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:860
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:883
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:910
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:927
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:944
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:961
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1045
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1087
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1118
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1153
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1280
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1328
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1402
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1555
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1595
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1635
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1669
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2297
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:758
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:867
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:890
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:917
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:934
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:951
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:968
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1052
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1094
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1125
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1160
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1287
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1335
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1409
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1562
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1602
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1642
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1676
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2304
 msgid "Post id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:769
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:798
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:992
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:776
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:805
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:999
 msgid "Post Type is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:802
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:887
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1244
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:809
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:894
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1251
 msgid "Meta Key is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:806
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:813
 msgid "Meta Value is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:819
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:826
 #: pro/backend/app/src/Integrations/Voxel/Services/PostService.php:264
 msgid "The compare operator is not supported. Select an operator from the list."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:827
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:834
 msgid "The value type is not supported. Select a type from the list."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:837
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:844
 msgid "The meta value is not a valid date. Enter a date such as 2026-05-18, or a word such as \"today\"."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:893
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:900
 msgid "Post Metadata not found with provided id and meta key"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:988
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:995
 msgid "Post title is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:996
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1003
 msgid "Post Status is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1005
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1012
 msgid "Failed to create post."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1054
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1061
 msgid "Failed to update post."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1099
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1106
 msgid "Failed to update post status."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1124
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1131
 msgid "Failed to deleted post"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1127
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1134
 msgid "Post deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1214
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1240
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1365
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1221
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1247
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1372
 msgid "Comment id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1250
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1257
 msgid "Comment Metadata not found with provided id and meta key"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1284
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1336
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1291
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1343
 msgid "Comment is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1288
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1340
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1295
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1347
 msgid "Author name is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1332
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1339
 msgid "comment id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1346
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1353
 msgid "Failed to reply comment."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1371
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1378
 msgid "Failed deleted comment"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1375
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1382
 msgid "Comment deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1447
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1486
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1517
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1454
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1493
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1524
 msgid "Post Type Key is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1468
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1475
 msgid "Failed to register post type."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1490
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1525
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1497
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1532
 msgid "Post Type not found."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1496
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1503
 msgid "Failed to unregister post type."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1499
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1506
 msgid "Successfully unregistered the Post Type."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1521
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1528
 msgid "Features (supports) are required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1563
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1603
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1570
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1610
 msgid "Term is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1569
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1576
 msgid "Failed add taxonomy to post."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1609
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1616
 msgid "Taxonomy does not removed"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1612
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1619
 msgid "Taxonomy removed Successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1639
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1673
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1646
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1680
 msgid "Post Tags are required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1645
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1652
 msgid "Failed to add tags to post."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1679
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1686
 msgid "Tags does not removed"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1682
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1689
 msgid "Tags removed Successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1709
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1716
 msgid "Image URL is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1722
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1729
 msgid "Failed to upload image."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1728
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1735
 msgid "Failed to uploaded image."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1745
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1752
 msgid "Failed to update image metadata."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1776
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1806
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1883
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1783
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1813
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1890
 msgid "Media id is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1782
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1789
 msgid "Failed deleted media"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1786
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1793
 msgid "Media deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1810
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1817
 msgid "Media new title is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1816
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1823
 msgid "Media not found with the provided ID or invalid media type."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1822
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1829
 msgid "Failed to rename media."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1826
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1833
 msgid "Media renamed successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1857
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1864
 msgid "Media title is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1863
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1870
 msgid "Media not found with the provided title."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1889
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1896
 msgid "Media not found with the provided id."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1917
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2138
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2182
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1924
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2145
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2189
 msgid "Taxonomy Identifier is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1923
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2186
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1930
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2193
 msgid "Taxonomy not found with provided slug"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1987
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:1994
 msgid "Taxonomy is required, if field is 'term_taxonomy_id'"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:1993
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2000
 msgid "Term not found with provided field & value or taxonomy"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2011
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2018
 msgid "Taxonomy is required'"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2100
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2107
 msgid "Term deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2101
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2108
 msgid "Failed to delete term"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2142
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2149
 msgid "Taxonomy Name is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2146
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2153
 msgid "Post Types is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2164
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2171
 msgid "Failed to register taxonomy."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2192
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2199
 msgid "Failed to unregister the taxonomy."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2195
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2202
 msgid "Successfully unregistered the taxonomy."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2274
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2281
 msgid "Deleted successfully"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2275
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2282
 msgid "Failed to delete"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2301
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2308
 msgid "Post category is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2322
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2345
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2329
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2352
 msgid "Plugin File is required"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2328
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2335
 msgid "Plugin is active."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2328
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2335
 msgid "Plugin is not active."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2349
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2356
 msgid "Plugin is already activated"
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2355
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2362
 msgid "Failed to activate the plugin."
 msgstr ""
 
-#: backend/app/src/Integrations/WordPress/WordPressServices.php:2358
+#: backend/app/src/Integrations/WordPress/WordPressServices.php:2365
 msgid "Plugin is successfully activated."
 msgstr ""
 
@@ -55622,4104 +55654,4112 @@ msgid "Custom User Password"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27028
-msgid "User Meta Field Map"
+msgid "Logs the new user in right after creation. Works only when a form on this site triggers the flow and Background Process is turned off in the flow settings. Never applies to editor or admin roles."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27030
-msgid "Show User Meta Field Mapping"
+msgid "Log In User Automatically"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27032
-msgid "Provide the unique role name. (Example: editor, subscriber)"
+msgid "User Meta Field Map"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27034
-msgid "Role Name"
+msgid "Show User Meta Field Mapping"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27036
-msgid "Provide the human readable name for the role. (Example: Editor, Subscriber)"
+msgid "Provide the unique role name. (Example: editor, subscriber)"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27038
-msgid "Role Display Name"
+msgid "Role Name"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27040
-msgid "Provide one or more user role capabilities as a comma-separated list or array. Accepted formats: edit_posts, manage_options, read (string input) [\"edit_posts\", \"manage_options\", \"read\"] (array input)"
+msgid "Provide the human readable name for the role. (Example: Editor, Subscriber)"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27042
-msgid "Role Capabilities"
+msgid "Role Display Name"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27044
-msgid "Map Email"
+msgid "Provide one or more user role capabilities as a comma-separated list or array. Accepted formats: edit_posts, manage_options, read (string input) [\"edit_posts\", \"manage_options\", \"read\"] (array input)"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27046
-msgid "Re-Assign User"
+msgid "Role Capabilities"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27048
-msgid "Re-Assign User Id"
+msgid "Map Email"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27050
-msgid "Map Custom User Id"
+msgid "Re-Assign User"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27052
-msgid "Use this code to trigger the action"
+msgid "Re-Assign User Id"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27054
-msgid "Select User Roles"
+msgid "Map Custom User Id"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27056
-msgid "Custom User Role"
+msgid "Use this code to trigger the action"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27058
-msgid "Map Custom User Role"
+msgid "Select User Roles"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:27060
+msgid "Custom User Role"
+msgstr ""
+
+#: languages/frontend-extracted-strings.php:27062
+msgid "Map Custom User Role"
+msgstr ""
+
+#: languages/frontend-extracted-strings.php:27064
 #: pro/backend/app/src/Integrations/Voxel/VoxelHelper.php:119
 #: pro/backend/app/src/Integrations/Voxel/VoxelHelper.php:133
 msgid "Comment Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27062
+#: languages/frontend-extracted-strings.php:27066
 msgid "Post Meta Key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27064
+#: languages/frontend-extracted-strings.php:27068
 msgid "Media Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27066
+#: languages/frontend-extracted-strings.php:27070
 msgid "Media Title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27068
+#: languages/frontend-extracted-strings.php:27072
 msgid "Select Date or Date and Time to compare dates. Then you can enter a word such as \"today\" as the value."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27070
+#: languages/frontend-extracted-strings.php:27074
 msgid "Value Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27072
+#: languages/frontend-extracted-strings.php:27076
 msgid "Date (Y-m-d)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27074
+#: languages/frontend-extracted-strings.php:27078
 msgid "Date and Time (Y-m-d H:i:s)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27076
+#: languages/frontend-extracted-strings.php:27080
 msgid "Post Meta value"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27078
+#: languages/frontend-extracted-strings.php:27082
 msgid "The field to retrieve the data. slug, name, term_id or term_taxonomy_id."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27080
+#: languages/frontend-extracted-strings.php:27084
 msgid "Enter the matching value for the selected field"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27082
+#: languages/frontend-extracted-strings.php:27086
 msgid "Taxonomy name is Optional, if field is term_taxonomy_id."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27084
+#: languages/frontend-extracted-strings.php:27088
 msgid "The field to retrieve the user with. id | slug | email | login."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27086
+#: languages/frontend-extracted-strings.php:27090
 msgid "Enter the matching value for the selected field — e.g., user id, email address, or username."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27088
+#: languages/frontend-extracted-strings.php:27092
 msgid "User Meta Key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27090
+#: languages/frontend-extracted-strings.php:27094
 msgid "A unique, lowercase slug (no spaces) used internally by WordPress. Example: automation_trigger. Once set, this should not be changed."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27092
+#: languages/frontend-extracted-strings.php:27096
 msgid "Taxonomy Identifier"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27094
+#: languages/frontend-extracted-strings.php:27098
 msgid "Provide the plugin file name of the plugin to check if it is active. Example: bit-pi/bit-pi.php"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27096
+#: languages/frontend-extracted-strings.php:27100
 msgid "Plugin File"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27098
+#: languages/frontend-extracted-strings.php:27102
 msgid "Whether to bypass Trash and force deletion."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27100
+#: languages/frontend-extracted-strings.php:27104
 msgid "Revisions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27102
+#: languages/frontend-extracted-strings.php:27106
 msgid "Trackbacks"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27104
+#: languages/frontend-extracted-strings.php:27108
 msgid "Page Attributes"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27106
+#: languages/frontend-extracted-strings.php:27110
 msgid "Thumbnail"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27108
+#: languages/frontend-extracted-strings.php:27112
 msgid "Post Formats"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27110
+#: languages/frontend-extracted-strings.php:27114
 msgid "Biographical Info"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27112
+#: languages/frontend-extracted-strings.php:27116
 msgid "any post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27114
+#: languages/frontend-extracted-strings.php:27118
 msgid "Hierarchy (Category Style)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27116
+#: languages/frontend-extracted-strings.php:27120
 msgid "A short descriptive summary of what the post type is."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27118
+#: languages/frontend-extracted-strings.php:27122
 msgid "Customize the permastruct slug. Defaults to Post Type key."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27120
+#: languages/frontend-extracted-strings.php:27124
 msgid "Custom URL Slug"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27122
+#: languages/frontend-extracted-strings.php:27126
 msgid "The display name for your taxonomy shown in the admin menu and meta boxes. Example: Trigger Type, Flow Category."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27124
+#: languages/frontend-extracted-strings.php:27128
 msgid "Select the content types (like posts, pages, or custom post types) this taxonomy should apply to."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27126
+#: languages/frontend-extracted-strings.php:27130
 msgid "Assign To Post Types"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27128
+#: languages/frontend-extracted-strings.php:27132
 msgid "Enable this if you want terms to support parent–child relationships (like categories). Disable for flat structures (like tags)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27130
+#: languages/frontend-extracted-strings.php:27134
 msgid "Toggle to show or hide this taxonomy in the WordPress dashboard. If off, it will still function but not be visible in menus."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27132
+#: languages/frontend-extracted-strings.php:27136
 msgid "Show in Admin Interface"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27134
+#: languages/frontend-extracted-strings.php:27138
 msgid "Required if you are using the block editor (Gutenberg) or building headless features via the REST API."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27136
+#: languages/frontend-extracted-strings.php:27140
 msgid "Enable for REST API"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27138
+#: languages/frontend-extracted-strings.php:27142
 msgid "Optional. Describe the purpose of this taxonomy. This appears in the admin area and helps other users understand its use."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27140
+#: languages/frontend-extracted-strings.php:27144
 msgid "Customize the URL used for term archive pages. For example, trigger makes term links look like /trigger/form-submit/. Leave blank to use the default."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27142
+#: languages/frontend-extracted-strings.php:27146
 msgid "Comment Reply"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27144
+#: languages/frontend-extracted-strings.php:27148
 msgid "Post type to unregister."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27146
+#: languages/frontend-extracted-strings.php:27150
 msgid "Provide the id of the parent post if this is a child post."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27148
+#: languages/frontend-extracted-strings.php:27152
 msgid "Get Log Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27150
+#: languages/frontend-extracted-strings.php:27154
 msgid "Search Log Entries"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27152
+#: languages/frontend-extracted-strings.php:27156
 msgid "Get Latest Log Entries"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27154
+#: languages/frontend-extracted-strings.php:27158
 msgid "Log Event"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27156
+#: languages/frontend-extracted-strings.php:27160
 msgid "Delete Log Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27158
+#: languages/frontend-extracted-strings.php:27162
 msgid "Delete Log Entries by Filter"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27160
+#: languages/frontend-extracted-strings.php:27164
 msgid "Delete Log Entries Older Than"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27162
+#: languages/frontend-extracted-strings.php:27166
 msgid "Event Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27164
+#: languages/frontend-extracted-strings.php:27168
 msgid "Enable Event"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27166
+#: languages/frontend-extracted-strings.php:27170
 msgid "Disable Event"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27168
+#: languages/frontend-extracted-strings.php:27172
 msgid "Get Disabled Events"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27170
+#: languages/frontend-extracted-strings.php:27174
 msgid "Monitoring Exclusions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27172
+#: languages/frontend-extracted-strings.php:27176
 msgid "Exclude User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27174
+#: languages/frontend-extracted-strings.php:27178
 msgid "Remove User Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27176
+#: languages/frontend-extracted-strings.php:27180
 msgid "Exclude Role"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27178
+#: languages/frontend-extracted-strings.php:27182
 msgid "Remove Role Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27180
+#: languages/frontend-extracted-strings.php:27184
 msgid "Exclude IP Address"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27182
+#: languages/frontend-extracted-strings.php:27186
 msgid "Remove IP Address Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27184
+#: languages/frontend-extracted-strings.php:27188
 msgid "Exclude Post Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27186
+#: languages/frontend-extracted-strings.php:27190
 msgid "Remove Post Type Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27188
+#: languages/frontend-extracted-strings.php:27192
 msgid "Exclude Post Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27190
+#: languages/frontend-extracted-strings.php:27194
 msgid "Remove Post Status Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27192
+#: languages/frontend-extracted-strings.php:27196
 msgid "Exclude Post Meta Key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27194
+#: languages/frontend-extracted-strings.php:27198
 msgid "Remove Post Meta Key Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27196
+#: languages/frontend-extracted-strings.php:27200
 msgid "Exclude User Meta Key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27198
+#: languages/frontend-extracted-strings.php:27202
 msgid "Remove User Meta Key Exclusion"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27200
+#: languages/frontend-extracted-strings.php:27204
 msgid "Get Exclusions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27202
+#: languages/frontend-extracted-strings.php:27206
 msgid "Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27204
+#: languages/frontend-extracted-strings.php:27208
 msgid "Users Logins & Sessions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27206
+#: languages/frontend-extracted-strings.php:27210
 msgid "User Activity Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27208
+#: languages/frontend-extracted-strings.php:27212
 msgid "Content & Comments"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27210
+#: languages/frontend-extracted-strings.php:27214
 msgid "Content Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27212
+#: languages/frontend-extracted-strings.php:27216
 msgid "Tag Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27214
+#: languages/frontend-extracted-strings.php:27218
 msgid "Category Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27216
+#: languages/frontend-extracted-strings.php:27220
 msgid "Custom Field Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27218
+#: languages/frontend-extracted-strings.php:27222
 msgid "Custom Field (ACF) Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27220
+#: languages/frontend-extracted-strings.php:27224
 msgid "Comment Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27222
+#: languages/frontend-extracted-strings.php:27226
 msgid "Widget Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27224
+#: languages/frontend-extracted-strings.php:27228
 msgid "Menu Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27226
+#: languages/frontend-extracted-strings.php:27230
 msgid "User Accounts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27228
+#: languages/frontend-extracted-strings.php:27232
 msgid "User Profile Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27230
+#: languages/frontend-extracted-strings.php:27234
 msgid "Plugins & Themes"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27232
+#: languages/frontend-extracted-strings.php:27236
 msgid "Plugin Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27234
+#: languages/frontend-extracted-strings.php:27238
 msgid "Theme Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27236
+#: languages/frontend-extracted-strings.php:27240
 msgid "Activity Logs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27238
+#: languages/frontend-extracted-strings.php:27242
 msgid "Activity Log Plugin Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27240
+#: languages/frontend-extracted-strings.php:27244
 msgid "Notifications & Integrations Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27242
+#: languages/frontend-extracted-strings.php:27246
 msgid "WordPress & System"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27244
+#: languages/frontend-extracted-strings.php:27248
 msgid "System Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27246
+#: languages/frontend-extracted-strings.php:27250
 msgid "Site Setting Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27248
+#: languages/frontend-extracted-strings.php:27252
 msgid "Email Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27250
+#: languages/frontend-extracted-strings.php:27254
 msgid "Database Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27252
+#: languages/frontend-extracted-strings.php:27256
 msgid "WooCommerce"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27254
+#: languages/frontend-extracted-strings.php:27258
 msgid "WooCommerce Product Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27256
+#: languages/frontend-extracted-strings.php:27260
 msgid "WooCommerce Product Review Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27258
+#: languages/frontend-extracted-strings.php:27262
 msgid "WooCommerce Store Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27260
+#: languages/frontend-extracted-strings.php:27264
 msgid "WooCommerce Payment Gateway Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27262
+#: languages/frontend-extracted-strings.php:27266
 msgid "WooCommerce Tax Setting Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27264
+#: languages/frontend-extracted-strings.php:27268
 msgid "WooCommerce Category Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27266
+#: languages/frontend-extracted-strings.php:27270
 msgid "WooCommerce Tag Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27268
+#: languages/frontend-extracted-strings.php:27272
 msgid "WooCommerce Attribute Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27270
+#: languages/frontend-extracted-strings.php:27274
 msgid "WooCommerce Coupon Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27272
+#: languages/frontend-extracted-strings.php:27276
 msgid "WooCommerce Order Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27274
+#: languages/frontend-extracted-strings.php:27278
 msgid "WooCommerce User Profile Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27276
+#: languages/frontend-extracted-strings.php:27280
 msgid "Advanced Custom Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27278
+#: languages/frontend-extracted-strings.php:27282
 msgid "Advanced Custom Fields Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27280
+#: languages/frontend-extracted-strings.php:27284
 msgid "bbPress"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27282
+#: languages/frontend-extracted-strings.php:27286
 msgid "bbPress Forum Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27284
+#: languages/frontend-extracted-strings.php:27288
 msgid "bbPress Topic Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27286
+#: languages/frontend-extracted-strings.php:27290
 msgid "bbPress Setting Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27288
+#: languages/frontend-extracted-strings.php:27292
 msgid "bbPress User Profile Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27290
+#: languages/frontend-extracted-strings.php:27294
 msgid "Paid Memberships Pro"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27292
+#: languages/frontend-extracted-strings.php:27296
 msgid "Paid Memberships Pro Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27294
+#: languages/frontend-extracted-strings.php:27298
 msgid "Rank Math"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27296
+#: languages/frontend-extracted-strings.php:27300
 msgid "Rank Math Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27298
+#: languages/frontend-extracted-strings.php:27302
 msgid "Redirection"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27300
+#: languages/frontend-extracted-strings.php:27304
 msgid "Redirection Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27302
+#: languages/frontend-extracted-strings.php:27306
 msgid "TablePress"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27304
+#: languages/frontend-extracted-strings.php:27308
 msgid "TablePress Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27306
+#: languages/frontend-extracted-strings.php:27310
 msgid "WPForms"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27308
+#: languages/frontend-extracted-strings.php:27312
 msgid "WPForms Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27310
+#: languages/frontend-extracted-strings.php:27314
 msgid "WP 2FA"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27312
+#: languages/frontend-extracted-strings.php:27316
 msgid "WP 2FA Setting Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27314
+#: languages/frontend-extracted-strings.php:27318
 msgid "WP 2FA User Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27316
+#: languages/frontend-extracted-strings.php:27320
 msgid "Yoast SEO"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27318
+#: languages/frontend-extracted-strings.php:27322
 msgid "Yoast SEO Post Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27320
+#: languages/frontend-extracted-strings.php:27324
 msgid "Yoast SEO Website Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27322
+#: languages/frontend-extracted-strings.php:27326
 msgid "Yoast SEO Setting Event Logged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27324
+#: languages/frontend-extracted-strings.php:27328
 msgid "Select Any Event to run the flow for every event in this group."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27326
+#: languages/frontend-extracted-strings.php:27330
 msgid "Select an event or Any Event"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27328
+#: languages/frontend-extracted-strings.php:27332
 msgid "Type an event ID or a word to search the list."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27330
+#: languages/frontend-extracted-strings.php:27334
 msgid "Enter the meta key. WP Activity Log does not log changes to this key."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27332
+#: languages/frontend-extracted-strings.php:27336
 msgid "Map the log entry ID (occurrence_id) from a WP Activity Log trigger or search."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27334
+#: languages/frontend-extracted-strings.php:27338
 msgid "Log Entry ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27336
+#: languages/frontend-extracted-strings.php:27340
 msgid "You cannot restore deleted log entries. Set at least one filter. The action deletes all log entries that match every filter. If a mapped filter has no value, the action stops."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27338
+#: languages/frontend-extracted-strings.php:27342
 msgid "Select a user or Any User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27340
+#: languages/frontend-extracted-strings.php:27344
 #: pro/backend/app/src/Integrations/WpActivityLog/Services/EventService.php:495
 msgid "Severity"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27342
+#: languages/frontend-extracted-strings.php:27346
 msgid "Select a severity or Any Severity"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27344
+#: languages/frontend-extracted-strings.php:27348
 #: pro/backend/app/src/Integrations/WpActivityLog/Services/EventService.php:496
 msgid "Object"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27346
+#: languages/frontend-extracted-strings.php:27350
 msgid "Select an object or Any Object"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27348
+#: languages/frontend-extracted-strings.php:27352
 msgid "Select an event type or Any Event Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27350
+#: languages/frontend-extracted-strings.php:27354
 msgid "Use the YYYY-MM-DD HH:MM:SS format. The site time zone applies."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27352
+#: languages/frontend-extracted-strings.php:27356
 msgid "You cannot restore deleted log entries. Make sure that the age is correct before you run the flow."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27354
+#: languages/frontend-extracted-strings.php:27358
 msgid "Enter a number. The action deletes the log entries that are older than this age."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27356
+#: languages/frontend-extracted-strings.php:27360
 msgid "Older Than"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27358
+#: languages/frontend-extracted-strings.php:27362
 msgid "Select a time unit"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27360
+#: languages/frontend-extracted-strings.php:27364
 msgid "Select Any Event to run the flow for every logged event."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27362
+#: languages/frontend-extracted-strings.php:27366
 msgid "Enter an IPv4 or IPv6 address, or an IPv4 range such as 192.168.1.1-50."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27364
+#: languages/frontend-extracted-strings.php:27368
 msgid "WP Activity Log does not log changes to posts with this status."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27366
+#: languages/frontend-extracted-strings.php:27370
 msgid "Select a post status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27368
+#: languages/frontend-extracted-strings.php:27372
 msgid "WP Activity Log does not log changes to posts of this type."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27370
+#: languages/frontend-extracted-strings.php:27374
 msgid "WP Activity Log does not log the activity of users with this role."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27372
+#: languages/frontend-extracted-strings.php:27376
 msgid "WP Activity Log does not log the activity of this user."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27374
+#: languages/frontend-extracted-strings.php:27378
 msgid "Enter the maximum number of log entries to get. The default is 20."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27376
+#: languages/frontend-extracted-strings.php:27380
 msgid "Enable the event in WP Activity Log before you log it."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27378
+#: languages/frontend-extracted-strings.php:27382
 msgid "Select the user who did the activity. Leave empty to log the event without a user."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27380
+#: languages/frontend-extracted-strings.php:27384
 msgid "Add Event Data"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27382
+#: languages/frontend-extracted-strings.php:27386
 msgid "Add the values for the placeholders in the event message, for example PostTitle."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27384
+#: languages/frontend-extracted-strings.php:27388
 msgid "Event Data #{COUNT}"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27386
+#: languages/frontend-extracted-strings.php:27390
 msgid "Event Data"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27388
+#: languages/frontend-extracted-strings.php:27392
 msgid "The list shows the current exclusions. Turn on Map to enter a value that is not in the list."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27390
+#: languages/frontend-extracted-strings.php:27394
 msgid "Select an excluded IP address"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27392
+#: languages/frontend-extracted-strings.php:27396
 msgid "Select an excluded post meta key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27394
+#: languages/frontend-extracted-strings.php:27398
 msgid "Select an excluded post status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27396
+#: languages/frontend-extracted-strings.php:27400
 msgid "Select an excluded post type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27398
+#: languages/frontend-extracted-strings.php:27402
 msgid "Select an excluded role"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27400
+#: languages/frontend-extracted-strings.php:27404
 msgid "Select an excluded user"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27402
+#: languages/frontend-extracted-strings.php:27406
 msgid "Select an excluded user meta key"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27404
+#: languages/frontend-extracted-strings.php:27408
 msgid "The default is Newest First."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27406
+#: languages/frontend-extracted-strings.php:27410
 msgid "Newest First"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27408
+#: languages/frontend-extracted-strings.php:27412
 msgid "Oldest First"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27410
+#: languages/frontend-extracted-strings.php:27414
 msgid "Import Completed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27412
+#: languages/frontend-extracted-strings.php:27416
 msgid "**When Trigger**: An import is completed successfully. This trigger fires when a WP All Import import finishes without failures."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27414
+#: languages/frontend-extracted-strings.php:27418
 msgid "Import Failed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27416
+#: languages/frontend-extracted-strings.php:27420
 msgid "**When Trigger**: An import fails. This trigger fires when a WP All Import import completes with failures."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27418
+#: languages/frontend-extracted-strings.php:27422
 msgid "Post Type Imported"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27420
+#: languages/frontend-extracted-strings.php:27424
 msgid "**When Trigger**: A post is imported. This trigger fires when a post of any type is imported via WP All Import."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27422
+#: languages/frontend-extracted-strings.php:27426
 msgid "Create Reservation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27424
+#: languages/frontend-extracted-strings.php:27428
 msgid "Update Reservation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27426
+#: languages/frontend-extracted-strings.php:27430
 msgid "Delete Reservation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27428
+#: languages/frontend-extracted-strings.php:27432
 msgid "Get Reservation (By ID)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27430
+#: languages/frontend-extracted-strings.php:27434
 msgid "Want to see a specific reservation? Just hit **Test Run** to fetch it."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27432
+#: languages/frontend-extracted-strings.php:27436
 msgid "Get All Reservations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27434
+#: languages/frontend-extracted-strings.php:27438
 msgid "Want to see reservations? Just hit **Test Run** to fetch them."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27436
+#: languages/frontend-extracted-strings.php:27440
 msgid "Get All Locations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27438
+#: languages/frontend-extracted-strings.php:27442
 msgid "Want to see locations? Just hit **Test Run** to fetch them."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27440
+#: languages/frontend-extracted-strings.php:27444
 msgid "Reservation Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27442
+#: languages/frontend-extracted-strings.php:27446
 msgid "Reservation Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27444
+#: languages/frontend-extracted-strings.php:27448
 msgid "Reservation Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27446
+#: languages/frontend-extracted-strings.php:27450
 msgid "Reservation Cancelled"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27448
+#: languages/frontend-extracted-strings.php:27452
 msgid "Reservation Notification Sent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27450
+#: languages/frontend-extracted-strings.php:27454
 msgid "Reservation Cancelled Notification Sent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27452
+#: languages/frontend-extracted-strings.php:27456
 msgid "Order Notification Sent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27454
+#: languages/frontend-extracted-strings.php:27458
 msgid "Reservation ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27456
+#: languages/frontend-extracted-strings.php:27460
 msgid "Enter the Reservation ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27458
+#: languages/frontend-extracted-strings.php:27462
 msgid "Total Guest"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27460
+#: languages/frontend-extracted-strings.php:27464
 msgid "Table Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27462
+#: languages/frontend-extracted-strings.php:27466
 msgid "Branch ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27464
+#: languages/frontend-extracted-strings.php:27468
 msgid "Branch Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27466
+#: languages/frontend-extracted-strings.php:27470
 msgid "Select the new status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27468
+#: languages/frontend-extracted-strings.php:27472
 msgid "Enter notes (optional)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27470
+#: languages/frontend-extracted-strings.php:27474
 msgid "Get Table (All)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27472
+#: languages/frontend-extracted-strings.php:27476
 msgid "Get Table (Single)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27474
+#: languages/frontend-extracted-strings.php:27478
 msgid "Get Table Rows"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27476
+#: languages/frontend-extracted-strings.php:27480
 msgid "Table Saved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27478
+#: languages/frontend-extracted-strings.php:27482
 msgid "Row Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27480
+#: languages/frontend-extracted-strings.php:27484
 msgid "Column Inserted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27482
+#: languages/frontend-extracted-strings.php:27486
 msgid "Chart Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27484
+#: languages/frontend-extracted-strings.php:27488
 msgid "for custom mapping table id should be provided in the input data"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27486
+#: languages/frontend-extracted-strings.php:27490
 msgid "Get Contact Group (All)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27488
+#: languages/frontend-extracted-strings.php:27492
 msgid "Want to see contact groups? Just hit **Test Run** to fetch them."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27490
+#: languages/frontend-extracted-strings.php:27494
 msgid "Add Contact To Group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27492
+#: languages/frontend-extracted-strings.php:27496
 msgid "Remove Contact From Group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27494
+#: languages/frontend-extracted-strings.php:27498
 msgid "Add Note To Contact"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27496
+#: languages/frontend-extracted-strings.php:27500
 msgid "Get Employee (All)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27498
+#: languages/frontend-extracted-strings.php:27502
 msgid "Want to see employees? Just hit **Test Run** to fetch them."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27500
+#: languages/frontend-extracted-strings.php:27504
 msgid "Get Employee (By Id)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27502
+#: languages/frontend-extracted-strings.php:27506
 msgid "Create Department"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27504
+#: languages/frontend-extracted-strings.php:27508
 msgid "Create Designation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27506
+#: languages/frontend-extracted-strings.php:27510
 msgid "Create Holiday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27508
+#: languages/frontend-extracted-strings.php:27512
 msgid "Create Expense"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27510
+#: languages/frontend-extracted-strings.php:27514
 msgid "A contact owner is assigned"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27512
+#: languages/frontend-extracted-strings.php:27516
 msgid "A contact is unsubscribed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27514
+#: languages/frontend-extracted-strings.php:27518
 msgid "A contact is added to group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27516
+#: languages/frontend-extracted-strings.php:27520
 msgid "A contact is removed from group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27518
+#: languages/frontend-extracted-strings.php:27522
 msgid "A note is added to a contact"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27520
+#: languages/frontend-extracted-strings.php:27524
 msgid "A task is assigned"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27522
+#: languages/frontend-extracted-strings.php:27526
 msgid "A contact group is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27524
+#: languages/frontend-extracted-strings.php:27528
 msgid "An employee is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27526
+#: languages/frontend-extracted-strings.php:27530
 msgid "An employee is updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27528
+#: languages/frontend-extracted-strings.php:27532
 msgid "An employee is deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27530
+#: languages/frontend-extracted-strings.php:27534
 msgid "A department is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27532
+#: languages/frontend-extracted-strings.php:27536
 msgid "A designation is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27534
+#: languages/frontend-extracted-strings.php:27538
 msgid "A leave request is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27536
+#: languages/frontend-extracted-strings.php:27540
 msgid "A leave request is approved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27538
+#: languages/frontend-extracted-strings.php:27542
 msgid "A leave request is rejected"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27540
+#: languages/frontend-extracted-strings.php:27544
 msgid "A holiday is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27542
+#: languages/frontend-extracted-strings.php:27546
 msgid "A bill is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27544
+#: languages/frontend-extracted-strings.php:27548
 msgid "A bill is updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27546
+#: languages/frontend-extracted-strings.php:27550
 msgid "A sales invoice is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27548
+#: languages/frontend-extracted-strings.php:27552
 msgid "A sales invoice is updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27550
+#: languages/frontend-extracted-strings.php:27554
 msgid "A purchase is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27552
+#: languages/frontend-extracted-strings.php:27556
 msgid "A purchase is updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27554
+#: languages/frontend-extracted-strings.php:27558
 msgid "An expense is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27556
+#: languages/frontend-extracted-strings.php:27560
 msgid "A payment is received"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27558
+#: languages/frontend-extracted-strings.php:27562
 msgid "A bill payment is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27560
+#: languages/frontend-extracted-strings.php:27564
 msgid "A purchase payment is created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27562
+#: languages/frontend-extracted-strings.php:27566
 msgid "Enter the content of the note."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27564
+#: languages/frontend-extracted-strings.php:27568
 msgid "Employee User Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27566
+#: languages/frontend-extracted-strings.php:27570
 msgid "Life Stage"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27568
+#: languages/frontend-extracted-strings.php:27572
 msgid "Select a life stage"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27570
+#: languages/frontend-extracted-strings.php:27574
 msgid "WP user id of the department lead (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27572
+#: languages/frontend-extracted-strings.php:27576
 msgid "Lead (User Id)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27574
+#: languages/frontend-extracted-strings.php:27578
 msgid "Parent department id (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27576
+#: languages/frontend-extracted-strings.php:27580
 msgid "Parent Department Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27578
+#: languages/frontend-extracted-strings.php:27582
 msgid "Select a department"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27580
+#: languages/frontend-extracted-strings.php:27584
 msgid "Designation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27582
+#: languages/frontend-extracted-strings.php:27586
 msgid "Select a designation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27584
+#: languages/frontend-extracted-strings.php:27588
 msgid "Optional. People id (contact/vendor) linked to this expense."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27586
+#: languages/frontend-extracted-strings.php:27590
 msgid "People Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27588
+#: languages/frontend-extracted-strings.php:27592
 msgid "Format: YYYY-MM-DD"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27590
+#: languages/frontend-extracted-strings.php:27594
 msgid "Voucher Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27592
+#: languages/frontend-extracted-strings.php:27596
 msgid "Transaction Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27594
+#: languages/frontend-extracted-strings.php:27598
 msgid "Check No"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27596
+#: languages/frontend-extracted-strings.php:27600
 msgid "Particulars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27598
+#: languages/frontend-extracted-strings.php:27602
 msgid "Payment method id (1 = Cash by default)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27600
+#: languages/frontend-extracted-strings.php:27604
 msgid "Transaction By"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27602
+#: languages/frontend-extracted-strings.php:27606
 msgid "Source ledger id (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27604
+#: languages/frontend-extracted-strings.php:27608
 msgid "Ledger Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27606
+#: languages/frontend-extracted-strings.php:27610
 msgid "Deposit ledger id."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27608
+#: languages/frontend-extracted-strings.php:27612
 msgid "Deposit To"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27610
+#: languages/frontend-extracted-strings.php:27614
 msgid "WP user id to assign the task to. Leave empty to assign to current user."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27612
+#: languages/frontend-extracted-strings.php:27616
 msgid "Assigned To (User Id)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27614
+#: languages/frontend-extracted-strings.php:27618
 msgid "Format: YYYY-MM-DD HH:mm:ss"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27616
+#: languages/frontend-extracted-strings.php:27620
 msgid "Company Id"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27618
+#: languages/frontend-extracted-strings.php:27622
 msgid "Enable to permanently delete the company. Leave disabled for soft-delete."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27620
+#: languages/frontend-extracted-strings.php:27624
 msgid "Enable to permanently delete the contact. Leave disabled for soft-delete."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27622
+#: languages/frontend-extracted-strings.php:27626
 msgid "New topic added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27624
+#: languages/frontend-extracted-strings.php:27628
 msgid "New reply added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27626
+#: languages/frontend-extracted-strings.php:27630
 msgid "Upvoted a post or topic"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27628
+#: languages/frontend-extracted-strings.php:27632
 msgid "Downvoted a post or topic"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27630
+#: languages/frontend-extracted-strings.php:27634
 msgid "Liked a post or topic"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27632
+#: languages/frontend-extracted-strings.php:27636
 msgid "Disliked a post or topic"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27634
+#: languages/frontend-extracted-strings.php:27638
 msgid "Received an upvote as an author"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27636
+#: languages/frontend-extracted-strings.php:27640
 msgid "Received a downvote as an author"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27638
+#: languages/frontend-extracted-strings.php:27642
 msgid "Received a like as an author"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27640
+#: languages/frontend-extracted-strings.php:27644
 msgid "Received a dislike as an author"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27642
+#: languages/frontend-extracted-strings.php:27646
 msgid "Answered a question"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27644
+#: languages/frontend-extracted-strings.php:27648
 msgid "Received an answer to a question"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27646
+#: languages/frontend-extracted-strings.php:27650
 msgid "Select a forum"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27648
+#: languages/frontend-extracted-strings.php:27652
 msgid "Update Booking Customer"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27650
+#: languages/frontend-extracted-strings.php:27654
 msgid "Update Booking Note"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27652
+#: languages/frontend-extracted-strings.php:27656
 msgid "Mark Payment Complete"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27654
+#: languages/frontend-extracted-strings.php:27658
 msgid "Booking Items"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27656
+#: languages/frontend-extracted-strings.php:27660
 msgid "Add Room to Booking"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27658
+#: languages/frontend-extracted-strings.php:27662
 msgid "Remove Booking Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27660
+#: languages/frontend-extracted-strings.php:27664
 msgid "Apply Coupon to Booking"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27662
+#: languages/frontend-extracted-strings.php:27666
 msgid "Remove Coupon from Booking"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27664
+#: languages/frontend-extracted-strings.php:27668
 msgid "Rooms"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27666
+#: languages/frontend-extracted-strings.php:27670
 msgid "Create Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27668
+#: languages/frontend-extracted-strings.php:27672
 msgid "Update Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27670
+#: languages/frontend-extracted-strings.php:27674
 msgid "Delete Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27672
+#: languages/frontend-extracted-strings.php:27676
 msgid "Get Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27674
+#: languages/frontend-extracted-strings.php:27678
 msgid "Check Room Availability"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27676
+#: languages/frontend-extracted-strings.php:27680
 msgid "Room Pricing"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27678
+#: languages/frontend-extracted-strings.php:27682
 msgid "Set Room Regular Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27680
+#: languages/frontend-extracted-strings.php:27684
 msgid "Add Seasonal Pricing Plan"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27682
+#: languages/frontend-extracted-strings.php:27686
 msgid "Room Types"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27684
+#: languages/frontend-extracted-strings.php:27688
 msgid "Create Room Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27686
+#: languages/frontend-extracted-strings.php:27690
 msgid "Extras"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27688
+#: languages/frontend-extracted-strings.php:27692
 msgid "Create Extra"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27690
+#: languages/frontend-extracted-strings.php:27694
 msgid "Update Extra"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27692
+#: languages/frontend-extracted-strings.php:27696
 msgid "Delete Extra"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27694
+#: languages/frontend-extracted-strings.php:27698
 msgid "Assign Extras to Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27696
+#: languages/frontend-extracted-strings.php:27700
 msgid "Add Room Review"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27698
+#: languages/frontend-extracted-strings.php:27702
 msgid "Booking Processing"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27700
+#: languages/frontend-extracted-strings.php:27704
 msgid "Booking Room Added or Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27702
+#: languages/frontend-extracted-strings.php:27706
 msgid "Room Added to Cart"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27704
+#: languages/frontend-extracted-strings.php:27708
 msgid "Extra Added to Cart"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27706
+#: languages/frontend-extracted-strings.php:27710
 msgid "Room Review Added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27708
+#: languages/frontend-extracted-strings.php:27712
 msgid "Room Saved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27710
+#: languages/frontend-extracted-strings.php:27714
 msgid "Select a room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27712
+#: languages/frontend-extracted-strings.php:27716
 msgid "Default is Approved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27714
+#: languages/frontend-extracted-strings.php:27718
 msgid "Check-in Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27716
+#: languages/frontend-extracted-strings.php:27720
 msgid "Check-out Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27718
+#: languages/frontend-extracted-strings.php:27722
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/BaseService.php:164
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:295
 msgid "Room Quantity"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27720
+#: languages/frontend-extracted-strings.php:27724
 msgid "Default is 1"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27722
+#: languages/frontend-extracted-strings.php:27726
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/BaseService.php:164
 msgid "Adults"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27724
+#: languages/frontend-extracted-strings.php:27728
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/BaseService.php:168
 msgid "Children"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27726
+#: languages/frontend-extracted-strings.php:27730
 msgid "Default is 0"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27728
+#: languages/frontend-extracted-strings.php:27732
 msgid "The base price applies to each day that has no day price."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27730
+#: languages/frontend-extracted-strings.php:27734
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:178
 msgid "Base Price per Night"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27732
+#: languages/frontend-extracted-strings.php:27736
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:179
 msgid "Sunday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27734
+#: languages/frontend-extracted-strings.php:27738
 msgid "Leave empty to use the base price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27736
+#: languages/frontend-extracted-strings.php:27740
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:180
 msgid "Monday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27738
+#: languages/frontend-extracted-strings.php:27742
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:181
 msgid "Tuesday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27740
+#: languages/frontend-extracted-strings.php:27744
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:182
 msgid "Wednesday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27742
+#: languages/frontend-extracted-strings.php:27746
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:183
 msgid "Thursday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27744
+#: languages/frontend-extracted-strings.php:27748
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:184
 msgid "Friday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27746
+#: languages/frontend-extracted-strings.php:27750
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomPricingService.php:185
 msgid "Saturday Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27748
+#: languages/frontend-extracted-strings.php:27752
 msgid "Select extras"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27750
+#: languages/frontend-extracted-strings.php:27754
 msgid "Assign Mode"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27752
+#: languages/frontend-extracted-strings.php:27756
 msgid "Default is Add"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27754
+#: languages/frontend-extracted-strings.php:27758
 msgid "Select a room or Any Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27756
+#: languages/frontend-extracted-strings.php:27760
 msgid "Customer Title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27758
+#: languages/frontend-extracted-strings.php:27762
 msgid "Select a title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27760
+#: languages/frontend-extracted-strings.php:27764
 msgid "Customer State"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27762
+#: languages/frontend-extracted-strings.php:27766
 msgid "Customer Postal Code"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27764
+#: languages/frontend-extracted-strings.php:27768
 #: pro/backend/app/src/Integrations/WcBookings/WcBookingsHelper.php:69
 msgid "Booking Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27766
+#: languages/frontend-extracted-strings.php:27770
 msgid "Default is Pending"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27768
+#: languages/frontend-extracted-strings.php:27772
 msgid "Booking Note"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27770
+#: languages/frontend-extracted-strings.php:27774
 msgid "Enter an amount for a cart discount or a percentage for a cart % discount."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27772
+#: languages/frontend-extracted-strings.php:27776
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/CouponService.php:326
 msgid "Discount Value"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27774
+#: languages/frontend-extracted-strings.php:27778
 msgid "Valid From"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27776
+#: languages/frontend-extracted-strings.php:27780
 msgid "Valid Until"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27778
+#: languages/frontend-extracted-strings.php:27782
 msgid "Extra Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27780
+#: languages/frontend-extracted-strings.php:27784
 msgid "Default is Package"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27782
+#: languages/frontend-extracted-strings.php:27786
 msgid "Default is Trip"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27784
+#: languages/frontend-extracted-strings.php:27788
 msgid "Add this extra to each booking of a room that has it."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27786
+#: languages/frontend-extracted-strings.php:27790
 msgid "Room Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27788
+#: languages/frontend-extracted-strings.php:27792
 msgid "Room Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27790
+#: languages/frontend-extracted-strings.php:27794
 msgid "Default is Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27792
+#: languages/frontend-extracted-strings.php:27796
 msgid "Enter how many rooms of this type you can book."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27794
+#: languages/frontend-extracted-strings.php:27798
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:345
 msgid "Number of Rooms"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27796
+#: languages/frontend-extracted-strings.php:27800
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:345
 msgid "Max Adults per Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27798
+#: languages/frontend-extracted-strings.php:27802
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:352
 msgid "Max Children per Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27800
+#: languages/frontend-extracted-strings.php:27804
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:353
 msgid "Beds"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27802
+#: languages/frontend-extracted-strings.php:27806
 msgid "Area"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27804
+#: languages/frontend-extracted-strings.php:27808
 msgid "Select room types"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27806
+#: languages/frontend-extracted-strings.php:27810
 msgid "This price applies to every day of the week."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27808
+#: languages/frontend-extracted-strings.php:27812
 #: pro/backend/app/src/Integrations/WpHotelBooking/Services/RoomService.php:354
 msgid "Regular Price per Night"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27810
+#: languages/frontend-extracted-strings.php:27814
 msgid "Add the room to the featured list."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27812
+#: languages/frontend-extracted-strings.php:27816
 msgid "External Link"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27814
+#: languages/frontend-extracted-strings.php:27818
 msgid "Additional Information"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27816
+#: languages/frontend-extracted-strings.php:27820
 msgid "Room Rules"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27818
+#: languages/frontend-extracted-strings.php:27822
 msgid "Parent Room Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27820
+#: languages/frontend-extracted-strings.php:27824
 msgid "Select a parent room type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27822
+#: languages/frontend-extracted-strings.php:27826
 msgid "Skip the trash and delete the booking permanently."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27824
+#: languages/frontend-extracted-strings.php:27828
 msgid "Skip the trash and delete the coupon permanently."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27826
+#: languages/frontend-extracted-strings.php:27830
 msgid "Extra"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27828
+#: languages/frontend-extracted-strings.php:27832
 msgid "Select an extra"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27830
+#: languages/frontend-extracted-strings.php:27834
 msgid "Skip the trash and delete the extra permanently."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27832
+#: languages/frontend-extracted-strings.php:27836
 msgid "Skip the trash and delete the room permanently."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27834
+#: languages/frontend-extracted-strings.php:27838
 msgid "Mr."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27836
+#: languages/frontend-extracted-strings.php:27840
 msgid "Ms."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27838
+#: languages/frontend-extracted-strings.php:27842
 msgid "Mrs."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27840
+#: languages/frontend-extracted-strings.php:27844
 msgid "Miss."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27842
+#: languages/frontend-extracted-strings.php:27846
 msgid "Dr."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27844
+#: languages/frontend-extracted-strings.php:27848
 msgid "Prof."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27846
+#: languages/frontend-extracted-strings.php:27850
 msgid "Cart Discount"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27848
+#: languages/frontend-extracted-strings.php:27852
 msgid "Cart % Discount"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27850
+#: languages/frontend-extracted-strings.php:27854
 msgid "Trip"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27852
+#: languages/frontend-extracted-strings.php:27856
 msgid "Add to the current extras"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27854
+#: languages/frontend-extracted-strings.php:27858
 msgid "Replace the current extras"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27856
+#: languages/frontend-extracted-strings.php:27860
 msgid "1 Star"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27858
+#: languages/frontend-extracted-strings.php:27862
 msgid "2 Stars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27860
+#: languages/frontend-extracted-strings.php:27864
 msgid "3 Stars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27862
+#: languages/frontend-extracted-strings.php:27866
 msgid "4 Stars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27864
+#: languages/frontend-extracted-strings.php:27868
 msgid "5 Stars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27866
+#: languages/frontend-extracted-strings.php:27870
 msgid "Select a booking first to load its items."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27868
+#: languages/frontend-extracted-strings.php:27872
 msgid "Booking Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27870
+#: languages/frontend-extracted-strings.php:27874
 msgid "Select a booking item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27872
+#: languages/frontend-extracted-strings.php:27876
 msgid "Select yes or no"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27874
+#: languages/frontend-extracted-strings.php:27878
 msgid "This price replaces the price of every day of the week."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27876
+#: languages/frontend-extracted-strings.php:27880
 msgid "Job Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27878
+#: languages/frontend-extracted-strings.php:27882
 msgid "**When Trigger**: After a user publishes a new job of a particular type."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27880
+#: languages/frontend-extracted-strings.php:27884
 msgid "Job marked as filled"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27882
+#: languages/frontend-extracted-strings.php:27886
 msgid "**When Trigger**: After a user marks a job as filled.."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27884
+#: languages/frontend-extracted-strings.php:27888
 msgid "Job marked as not filled"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27886
+#: languages/frontend-extracted-strings.php:27890
 msgid "**When Trigger**: After a user marks a job as not filled."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27888
+#: languages/frontend-extracted-strings.php:27892
 msgid "Specific job type marked as filled"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27890
+#: languages/frontend-extracted-strings.php:27894
 msgid "**When Trigger**: After user marks a specific type (e.g., job types – full time, part time, etc.) of job as filled.."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27892
+#: languages/frontend-extracted-strings.php:27896
 msgid "Specific job type marked as not filled"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27894
+#: languages/frontend-extracted-strings.php:27898
 msgid "**When Trigger**: After a user marks a specific type (e.g., job types – full time, part time, etc.) of job as not filled."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27896
+#: languages/frontend-extracted-strings.php:27900
 msgid "Job updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27898
+#: languages/frontend-extracted-strings.php:27902
 msgid "**When Trigger**: After a user updates a job from the job dashboard."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27900
+#: languages/frontend-extracted-strings.php:27904
 msgid "Application received for a specific job type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27902
+#: languages/frontend-extracted-strings.php:27906
 msgid "**When Trigger**: After a user receives an application for a specific type of job."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27904
+#: languages/frontend-extracted-strings.php:27908
 msgid "User received an application for a specific job type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27906
+#: languages/frontend-extracted-strings.php:27910
 msgid "**When Trigger**: After a user’s application is set to a specific job type."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27908
+#: languages/frontend-extracted-strings.php:27912
 msgid "Application status updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27910
+#: languages/frontend-extracted-strings.php:27914
 msgid "**When Trigger**: After a user’s application is set to a specific status."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27912
+#: languages/frontend-extracted-strings.php:27916
 msgid "Specific job type application status updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27914
+#: languages/frontend-extracted-strings.php:27918
 msgid "**When Trigger**: After a user’s application for a specific job type is set to a specific status."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27916
+#: languages/frontend-extracted-strings.php:27920
 msgid "Applied with resume"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27918
+#: languages/frontend-extracted-strings.php:27922
 msgid "**When Trigger**: After a user applies with a resume."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27920
+#: languages/frontend-extracted-strings.php:27924
 msgid "Select Job Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27922
+#: languages/frontend-extracted-strings.php:27926
 msgid "Select a job type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27924
+#: languages/frontend-extracted-strings.php:27928
 msgid "Select Application Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27926
+#: languages/frontend-extracted-strings.php:27930
 msgid "Select a application-statuses"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27928
+#: languages/frontend-extracted-strings.php:27932
 msgid "Select Job"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27930
+#: languages/frontend-extracted-strings.php:27934
 msgid "Select a job"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27932
+#: languages/frontend-extracted-strings.php:27936
 msgid "Select a Job Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27934
+#: languages/frontend-extracted-strings.php:27938
 msgid "Add Points to Customer"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27936
+#: languages/frontend-extracted-strings.php:27940
 msgid "Remove Points from Customer"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27938
+#: languages/frontend-extracted-strings.php:27942
 msgid "Points Awarded to Customer"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27940
+#: languages/frontend-extracted-strings.php:27944
 msgid "This trigger fires when a customer earns loyalty points."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27942
+#: languages/frontend-extracted-strings.php:27946
 msgid "User submits a poll"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27944
+#: languages/frontend-extracted-strings.php:27948
 msgid "Calendars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27946
+#: languages/frontend-extracted-strings.php:27950
 msgid "Trash Calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27948
+#: languages/frontend-extracted-strings.php:27952
 msgid "Restore Calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27950
+#: languages/frontend-extracted-strings.php:27954
 msgid "Get Calendars"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27952
+#: languages/frontend-extracted-strings.php:27956
 msgid "Create Event (Book Date)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27954
+#: languages/frontend-extracted-strings.php:27958
 msgid "Book Date Range"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27956
+#: languages/frontend-extracted-strings.php:27960
 msgid "Delete Event by Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27958
+#: languages/frontend-extracted-strings.php:27962
 msgid "Get Events"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27960
+#: languages/frontend-extracted-strings.php:27964
 msgid "Legend Items"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27962
+#: languages/frontend-extracted-strings.php:27966
 msgid "Create Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27964
+#: languages/frontend-extracted-strings.php:27968
 msgid "Update Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27966
+#: languages/frontend-extracted-strings.php:27970
 msgid "Delete Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27968
+#: languages/frontend-extracted-strings.php:27972
 msgid "Set Default Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27970
+#: languages/frontend-extracted-strings.php:27974
 msgid "Set Legend Item Visibility"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27972
+#: languages/frontend-extracted-strings.php:27976
 msgid "Get Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27974
+#: languages/frontend-extracted-strings.php:27978
 msgid "Get Legend Items"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27976
+#: languages/frontend-extracted-strings.php:27980
 msgid "Update Calendar Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27978
+#: languages/frontend-extracted-strings.php:27982
 msgid "Get Calendar Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27980
+#: languages/frontend-extracted-strings.php:27984
 msgid "Update Event Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27982
+#: languages/frontend-extracted-strings.php:27986
 msgid "Get Event Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27984
+#: languages/frontend-extracted-strings.php:27988
 msgid "Update Legend Item Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27986
+#: languages/frontend-extracted-strings.php:27990
 msgid "Get Legend Item Meta"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27988
+#: languages/frontend-extracted-strings.php:27992
 msgid "Calendar Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27990
+#: languages/frontend-extracted-strings.php:27994
 msgid "Calendar Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27992
+#: languages/frontend-extracted-strings.php:27996
 msgid "Calendar Trashed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27994
+#: languages/frontend-extracted-strings.php:27998
 msgid "Calendar Restored"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27996
+#: languages/frontend-extracted-strings.php:28000
 msgid "Calendar Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:27998
+#: languages/frontend-extracted-strings.php:28002
 msgid "Calendar Data Saved (Editor)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28000
+#: languages/frontend-extracted-strings.php:28004
 msgid "Legend Item Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28002
+#: languages/frontend-extracted-strings.php:28006
 msgid "Legend Item Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28004
+#: languages/frontend-extracted-strings.php:28008
 msgid "Legend Item Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28006
+#: languages/frontend-extracted-strings.php:28010
 msgid "Select a calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28008
+#: languages/frontend-extracted-strings.php:28012
 msgid "Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28010
+#: languages/frontend-extracted-strings.php:28014
 msgid "Select a legend item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28012
+#: languages/frontend-extracted-strings.php:28016
 msgid "Start Date (YYYY-MM-DD)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28014
+#: languages/frontend-extracted-strings.php:28018
 msgid "End Date (YYYY-MM-DD)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28016
+#: languages/frontend-extracted-strings.php:28020
 msgid "Tooltip"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28018
+#: languages/frontend-extracted-strings.php:28022
 msgid "Select a calendar or Any Calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28020
+#: languages/frontend-extracted-strings.php:28024
 msgid "Copy Legend Items From Calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28022
+#: languages/frontend-extracted-strings.php:28026
 msgid "Select a calendar (optional)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28024
+#: languages/frontend-extracted-strings.php:28028
 msgid "Date (YYYY-MM-DD)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28026
+#: languages/frontend-extracted-strings.php:28030
 msgid "Color (hex)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28028
+#: languages/frontend-extracted-strings.php:28032
 msgid "Text Color (hex)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28030
+#: languages/frontend-extracted-strings.php:28034
 msgid "Default: Yes"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28032
+#: languages/frontend-extracted-strings.php:28036
 msgid "Default Legend Item"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28034
+#: languages/frontend-extracted-strings.php:28038
 msgid "Default: No"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28036
+#: languages/frontend-extracted-strings.php:28040
 msgid "Meta Key (leave empty for all)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28038
+#: languages/frontend-extracted-strings.php:28042
 msgid "Search by Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28040
+#: languages/frontend-extracted-strings.php:28044
 msgid "Month (1-12)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28042
+#: languages/frontend-extracted-strings.php:28046
 msgid "Day (1-31)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28044
+#: languages/frontend-extracted-strings.php:28048
 msgid "User completes payment for a form"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28046
+#: languages/frontend-extracted-strings.php:28050
 msgid "**When Trigger**: A payment is completed successfully. This trigger fires when a Stripe payment intent succeeds for a WP Simple Pay form."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28048
+#: languages/frontend-extracted-strings.php:28052
 msgid "User creates a subscription for a form"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28050
+#: languages/frontend-extracted-strings.php:28054
 msgid "**When Trigger**: A subscription is created. This trigger fires when a new subscription is created via WP Simple Pay."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28052
+#: languages/frontend-extracted-strings.php:28056
 msgid "User renews a subscription for a form"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28054
+#: languages/frontend-extracted-strings.php:28058
 msgid "**When Trigger**: A subscription is renewed. This trigger fires when a subscription payment succeeds for a WP Simple Pay form."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28056
+#: languages/frontend-extracted-strings.php:28060
 msgid "Subscription Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28058
+#: languages/frontend-extracted-strings.php:28062
 msgid "Fetches all tables."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28060
+#: languages/frontend-extracted-strings.php:28064
 msgid "Fetches a single table by ID."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28062
+#: languages/frontend-extracted-strings.php:28066
 msgid "Creates a new table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28064
+#: languages/frontend-extracted-strings.php:28068
 msgid "Update Table"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28066
+#: languages/frontend-extracted-strings.php:28070
 msgid "Updates an existing table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28068
+#: languages/frontend-extracted-strings.php:28072
 msgid "Deletes a table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28070
+#: languages/frontend-extracted-strings.php:28074
 msgid "Get Row from Table"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28072
+#: languages/frontend-extracted-strings.php:28076
 msgid "Gets a specific row from a table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28074
+#: languages/frontend-extracted-strings.php:28078
 msgid "Lists all rows in a table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28076
+#: languages/frontend-extracted-strings.php:28080
 msgid "Get Column from Table"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28078
+#: languages/frontend-extracted-strings.php:28082
 msgid "Gets a specific column from a table."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28080
+#: languages/frontend-extracted-strings.php:28084
 msgid "Get Cell from Table"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28082
+#: languages/frontend-extracted-strings.php:28086
 msgid "Gets the value of a specific cell."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28084
+#: languages/frontend-extracted-strings.php:28088
 msgid "Table Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28086
+#: languages/frontend-extracted-strings.php:28090
 msgid "Triggers when a new table is created."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28088
+#: languages/frontend-extracted-strings.php:28092
 msgid "Table Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28090
+#: languages/frontend-extracted-strings.php:28094
 msgid "Triggers when a table is updated."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28092
+#: languages/frontend-extracted-strings.php:28096
 msgid "Table Trashed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28094
+#: languages/frontend-extracted-strings.php:28098
 msgid "Triggers when a table is moved to trash."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28096
+#: languages/frontend-extracted-strings.php:28100
 msgid "Table Restored"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28098
+#: languages/frontend-extracted-strings.php:28102
 msgid "Triggers when a table is restored from trash."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28100
+#: languages/frontend-extracted-strings.php:28104
 msgid "Table Title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28102
+#: languages/frontend-extracted-strings.php:28106
 msgid "Enter the table title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28104
+#: languages/frontend-extracted-strings.php:28108
 msgid "Enter the table content (HTML)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28106
+#: languages/frontend-extracted-strings.php:28110
 msgid "Table Content"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28108
+#: languages/frontend-extracted-strings.php:28112
 msgid "<table>...</table>"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28110
+#: languages/frontend-extracted-strings.php:28114
 msgid "Select a table to delete"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28112
+#: languages/frontend-extracted-strings.php:28116
 msgid "Force delete (bypass trash)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28114
+#: languages/frontend-extracted-strings.php:28118
 msgid "Enter the row index (0-based)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28116
+#: languages/frontend-extracted-strings.php:28120
 msgid "Enter the column index (0-based)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28118
+#: languages/frontend-extracted-strings.php:28122
 msgid "Enter the new table title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28120
+#: languages/frontend-extracted-strings.php:28124
 msgid "Enter the new table content (HTML)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28122
+#: languages/frontend-extracted-strings.php:28126
 msgid "Enquiry Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28124
+#: languages/frontend-extracted-strings.php:28128
 msgid "Post Form Submission"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28126
+#: languages/frontend-extracted-strings.php:28130
 msgid "Registration Form Submission"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28128
+#: languages/frontend-extracted-strings.php:28132
 msgid "Profile Edit Form Submission"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28130
+#: languages/frontend-extracted-strings.php:28134
 msgid "User Metadata updated via Profile Edit Form"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28132
+#: languages/frontend-extracted-strings.php:28136
 msgid "Subscription Pack Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28134
+#: languages/frontend-extracted-strings.php:28138
 msgid "Note: navigate to the WS Form settings, select \"Run WordPress Hook\" as the action type, and enter the Hook Tag: bit_pi_do_action."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28136
+#: languages/frontend-extracted-strings.php:28140
 msgid "Get Subscriber by Mobile"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28138
+#: languages/frontend-extracted-strings.php:28142
 msgid "Get Subscribers"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28140
+#: languages/frontend-extracted-strings.php:28144
 msgid "Get Subscriber Groups by Number"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28142
+#: languages/frontend-extracted-strings.php:28146
 msgid "Get Groups"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28144
+#: languages/frontend-extracted-strings.php:28148
 msgid "Get SMS Balance"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28146
+#: languages/frontend-extracted-strings.php:28150
 msgid "OTP Generated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28148
+#: languages/frontend-extracted-strings.php:28152
 msgid "Subscriber Added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28150
+#: languages/frontend-extracted-strings.php:28154
 msgid "Subscriber Verified"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28152
+#: languages/frontend-extracted-strings.php:28156
 msgid "Number Unsubscribed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28154
+#: languages/frontend-extracted-strings.php:28158
 msgid "Name of the new subscriber group."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28156
+#: languages/frontend-extracted-strings.php:28160
 msgid "Subscriber mobile number."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28158
+#: languages/frontend-extracted-strings.php:28162
 msgid "Mobile Number"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28160
+#: languages/frontend-extracted-strings.php:28164
 msgid "The subscriber group to delete."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28162
+#: languages/frontend-extracted-strings.php:28166
 msgid "Mobile number of the subscriber to remove."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28164
+#: languages/frontend-extracted-strings.php:28168
 msgid "Limit removal to a specific group (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28166
+#: languages/frontend-extracted-strings.php:28170
 msgid "Mobile number to look up."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28168
+#: languages/frontend-extracted-strings.php:28172
 msgid "Count only within this group (optional). Leave empty for all subscribers."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28170
+#: languages/frontend-extracted-strings.php:28174
 msgid "Mobile number to look up groups for."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28172
+#: languages/frontend-extracted-strings.php:28176
 msgid "Limit the list to a specific group (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28174
+#: languages/frontend-extracted-strings.php:28178
 msgid "All subscribers"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28176
+#: languages/frontend-extracted-strings.php:28180
 msgid "One or more recipient numbers, separated by commas."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28178
+#: languages/frontend-extracted-strings.php:28182
 msgid "To (Mobile Number)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28180
+#: languages/frontend-extracted-strings.php:28184
 msgid "The text message body."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28182
+#: languages/frontend-extracted-strings.php:28186
 msgid "Sender ID / from number (optional, gateway dependent)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28184
+#: languages/frontend-extracted-strings.php:28188
 msgid "Flash Message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28186
+#: languages/frontend-extracted-strings.php:28190
 msgid "One or more media URLs for MMS, separated by commas (optional)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28188
+#: languages/frontend-extracted-strings.php:28192
 msgid "Media URLs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28190
+#: languages/frontend-extracted-strings.php:28194
 msgid "New name for the group."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28192
+#: languages/frontend-extracted-strings.php:28196
 msgid "Update Video"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28194
+#: languages/frontend-extracted-strings.php:28198
 msgid "Rate Video"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28196
+#: languages/frontend-extracted-strings.php:28200
 msgid "List My Playlists"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28198
+#: languages/frontend-extracted-strings.php:28202
 msgid "Get Playlist Videos"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28200
+#: languages/frontend-extracted-strings.php:28204
 msgid "Delete Playlist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28202
+#: languages/frontend-extracted-strings.php:28206
 msgid "Add Video to Playlist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28204
+#: languages/frontend-extracted-strings.php:28208
 msgid "Remove Video from Playlist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28206
+#: languages/frontend-extracted-strings.php:28210
 msgid "Get Video Comments"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28208
+#: languages/frontend-extracted-strings.php:28212
 msgid "Post Comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28210
+#: languages/frontend-extracted-strings.php:28214
 msgid "Set Comment Moderation Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28212
+#: languages/frontend-extracted-strings.php:28216
 msgid "New Video in Playlist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28214
+#: languages/frontend-extracted-strings.php:28218
 msgid "New Video on Channel"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28216
+#: languages/frontend-extracted-strings.php:28220
 msgid "The playlist to add the video to."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28218
+#: languages/frontend-extracted-strings.php:28222
 msgid "The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28220
+#: languages/frontend-extracted-strings.php:28224
 msgid "Optional. Where to put the video: 0 is the top. Leave empty to add it in the playlist's default place."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28222
+#: languages/frontend-extracted-strings.php:28226
 msgid "The playlist name."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28224
+#: languages/frontend-extracted-strings.php:28228
 msgid "Optional."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28226
+#: languages/frontend-extracted-strings.php:28230
 msgid "Who can see the playlist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28228
+#: languages/frontend-extracted-strings.php:28232
 msgid "The ID of the comment to delete. You can only delete your own comments."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28230
+#: languages/frontend-extracted-strings.php:28234
 msgid "The playlist to delete. The videos in it are not deleted."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28232
+#: languages/frontend-extracted-strings.php:28236
 msgid "The video to delete permanently. It must be on your channel. The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28234
+#: languages/frontend-extracted-strings.php:28238
 msgid "Leave empty to get your own channel. For another channel, paste its channel ID (it starts with UC). To find it, open the channel on YouTube, click \"...more\" under its name, then Share channel → Copy channel ID."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28236
+#: languages/frontend-extracted-strings.php:28240
 msgid "Channel ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28238
+#: languages/frontend-extracted-strings.php:28242
 msgid "Pick one of your playlists, or type or paste any playlist ID or URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28240
+#: languages/frontend-extracted-strings.php:28244
 msgid "How many videos to return, up to 1000. Default 50."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28242
+#: languages/frontend-extracted-strings.php:28246
 msgid "Newest first, or the most relevant first."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28244
+#: languages/frontend-extracted-strings.php:28248
 msgid "Most relevant"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28246
+#: languages/frontend-extracted-strings.php:28250
 msgid "How many comments to return, from 1 to 100. Default 20."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28248
+#: languages/frontend-extracted-strings.php:28252
 msgid "Could not load your playlists. Check the connection and try again."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28250
+#: languages/frontend-extracted-strings.php:28254
 msgid "Create OAuth credentials in <a target=\"_blank\" class=\"text-blue-600 underline\" rel=\"noopener noreferrer nofollow\" href=\"https://console.developers.google.com/apis/credentials\">Google Cloud Console</a> and enable the YouTube Data API v3 for that project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28252
+#: languages/frontend-extracted-strings.php:28256
 msgid "Playlist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28254
+#: languages/frontend-extracted-strings.php:28258
 msgid "Keep current"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28256
+#: languages/frontend-extracted-strings.php:28260
 msgid "How many playlists to return. Default 50."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28258
+#: languages/frontend-extracted-strings.php:28262
 msgid "Leave empty to watch your own channel. To watch another channel, paste its channel ID (it starts with UC). To find it, open the channel on YouTube, click \"...more\" under its name, then Share channel → Copy channel ID."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28260
+#: languages/frontend-extracted-strings.php:28264
 msgid "Watch one video, or every video on your channel."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28262
+#: languages/frontend-extracted-strings.php:28266
 msgid "Watch"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28264
+#: languages/frontend-extracted-strings.php:28268
 msgid "One video"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28266
+#: languages/frontend-extracted-strings.php:28270
 msgid "All videos on my channel"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28268
+#: languages/frontend-extracted-strings.php:28272
 msgid "The video to watch for new comments. The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28270
+#: languages/frontend-extracted-strings.php:28274
 msgid "The playlist to watch. Pick one of your playlists, or type or paste any playlist ID or URL, including someone else's public playlist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28272
+#: languages/frontend-extracted-strings.php:28276
 msgid "The video to comment on. The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28274
+#: languages/frontend-extracted-strings.php:28278
 msgid "The comment text."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28276
+#: languages/frontend-extracted-strings.php:28280
 msgid "Like, dislike, or remove your rating."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28278
+#: languages/frontend-extracted-strings.php:28282
 msgid "Like"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28280
+#: languages/frontend-extracted-strings.php:28284
 msgid "Dislike"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28282
+#: languages/frontend-extracted-strings.php:28286
 msgid "Remove rating"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28284
+#: languages/frontend-extracted-strings.php:28288
 msgid "The playlist to remove the video from."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28286
+#: languages/frontend-extracted-strings.php:28290
 msgid "The video to remove. If it is in the playlist more than once, the first one is removed. The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28288
+#: languages/frontend-extracted-strings.php:28292
 msgid "The ID of the comment to reply to, for example comment_id from the New Comment trigger."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28290
+#: languages/frontend-extracted-strings.php:28294
 msgid "The reply text."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28292
+#: languages/frontend-extracted-strings.php:28296
 #: pro/backend/app/src/Integrations/Voxel/VoxelHelper.php:132
 msgid "Reply"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28294
+#: languages/frontend-extracted-strings.php:28298
 msgid "What to search for, as you would type it in the YouTube search box."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28296
+#: languages/frontend-extracted-strings.php:28300
 msgid "Optional. To search only one channel, paste its channel ID (it starts with UC). To find it, open the channel on YouTube, click \"...more\" under its name, then Share channel → Copy channel ID."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28298
+#: languages/frontend-extracted-strings.php:28302
 msgid "How to sort the results."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28300
+#: languages/frontend-extracted-strings.php:28304
 msgid "Relevance"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28302
+#: languages/frontend-extracted-strings.php:28306
 msgid "Upload date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28304
+#: languages/frontend-extracted-strings.php:28308
 msgid "View count"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28306
+#: languages/frontend-extracted-strings.php:28310
 msgid "How many videos to return, from 1 to 50. Default 10. Each search uses 100 units of your daily YouTube quota."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28308
+#: languages/frontend-extracted-strings.php:28312
 msgid "One comment ID, or several separated by commas. The comments must be on your channel's videos."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28310
+#: languages/frontend-extracted-strings.php:28314
 msgid "Comment IDs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28312
+#: languages/frontend-extracted-strings.php:28316
 msgid "Published shows the comment, Held for review hides it until you approve it, Rejected removes it."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28314
+#: languages/frontend-extracted-strings.php:28318
 msgid "Held for review"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28316
+#: languages/frontend-extracted-strings.php:28320
 msgid "Only used with Rejected. Future comments from this author are rejected automatically."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28318
+#: languages/frontend-extracted-strings.php:28322
 msgid "Ban the author"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28320
+#: languages/frontend-extracted-strings.php:28324
 msgid "The playlist to update. Pick one of your playlists, or type or paste its ID or URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28322
+#: languages/frontend-extracted-strings.php:28326
 msgid "Optional. Leave empty to keep the current name."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28324
+#: languages/frontend-extracted-strings.php:28328
 msgid "Optional. Leave empty to keep the current description."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28326
+#: languages/frontend-extracted-strings.php:28330
 msgid "Optional. Leave empty to keep the current privacy."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28328
+#: languages/frontend-extracted-strings.php:28332
 msgid "The video to update. It must be on your channel. The video's ID or its YouTube URL."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28330
+#: languages/frontend-extracted-strings.php:28334
 msgid "Optional. Leave empty to keep the current title."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28332
+#: languages/frontend-extracted-strings.php:28336
 msgid "Optional. Separate tags with commas. They replace the current tags. Leave empty to keep them."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28334
+#: languages/frontend-extracted-strings.php:28338
 msgid "Optional. A YouTube category number, for example 22 for People & Blogs. Leave empty to keep the current category."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28336
+#: languages/frontend-extracted-strings.php:28340
 msgid "Add Ticket Comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28338
+#: languages/frontend-extracted-strings.php:28342
 msgid "Add Tags to Ticket"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28340
+#: languages/frontend-extracted-strings.php:28344
 msgid "Remove Tags from Ticket"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28342
+#: languages/frontend-extracted-strings.php:28346
 msgid "List Tickets"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28344
+#: languages/frontend-extracted-strings.php:28348
 msgid "Search Tickets"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28346
+#: languages/frontend-extracted-strings.php:28350
 msgid "Create or Update User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28348
+#: languages/frontend-extracted-strings.php:28352
 msgid "Suspend User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28350
+#: languages/frontend-extracted-strings.php:28354
 msgid "List Users"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28352
+#: languages/frontend-extracted-strings.php:28356
 msgid "List Organizations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28354
+#: languages/frontend-extracted-strings.php:28358
 msgid "Article Author Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28356
+#: languages/frontend-extracted-strings.php:28360
 msgid "Article Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28358
+#: languages/frontend-extracted-strings.php:28362
 msgid "Article Subscription Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28360
+#: languages/frontend-extracted-strings.php:28364
 msgid "Article Unpublished"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28362
+#: languages/frontend-extracted-strings.php:28366
 msgid "Article Vote Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28364
+#: languages/frontend-extracted-strings.php:28368
 msgid "Article Vote Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28366
+#: languages/frontend-extracted-strings.php:28370
 msgid "Article Vote Removed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28368
+#: languages/frontend-extracted-strings.php:28372
 msgid "Article Comment Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28370
+#: languages/frontend-extracted-strings.php:28374
 msgid "Article Comment Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28372
+#: languages/frontend-extracted-strings.php:28376
 msgid "Article Comment Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28374
+#: languages/frontend-extracted-strings.php:28378
 msgid "Article Comment Unpublished"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28376
+#: languages/frontend-extracted-strings.php:28380
 msgid "Community Post Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28378
+#: languages/frontend-extracted-strings.php:28382
 msgid "Community Post Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28380
+#: languages/frontend-extracted-strings.php:28384
 msgid "Community Post Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28382
+#: languages/frontend-extracted-strings.php:28386
 msgid "Community Post Unpublished"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28384
+#: languages/frontend-extracted-strings.php:28388
 msgid "Community Post Subscription Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28386
+#: languages/frontend-extracted-strings.php:28390
 msgid "Community Post Vote Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28388
+#: languages/frontend-extracted-strings.php:28392
 msgid "Community Post Vote Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28390
+#: languages/frontend-extracted-strings.php:28394
 msgid "Community Post Vote Removed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28392
+#: languages/frontend-extracted-strings.php:28396
 msgid "Community Post Comment Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28394
+#: languages/frontend-extracted-strings.php:28398
 msgid "Community Post Comment Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28396
+#: languages/frontend-extracted-strings.php:28400
 msgid "Community Post Comment Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28398
+#: languages/frontend-extracted-strings.php:28402
 msgid "Community Post Comment Unpublished"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28400
+#: languages/frontend-extracted-strings.php:28404
 msgid "Community Post Comment Vote Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28402
+#: languages/frontend-extracted-strings.php:28406
 msgid "Community Post Comment Vote Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28404
+#: languages/frontend-extracted-strings.php:28408
 msgid "Support Organization Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28406
+#: languages/frontend-extracted-strings.php:28410
 msgid "Support Organization Custom Field Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28408
+#: languages/frontend-extracted-strings.php:28412
 msgid "Support Organization Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28410
+#: languages/frontend-extracted-strings.php:28414
 msgid "Support Organization External ID Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28412
+#: languages/frontend-extracted-strings.php:28416
 msgid "Support Organization Name Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28414
+#: languages/frontend-extracted-strings.php:28418
 msgid "Support Organization Tags Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28416
+#: languages/frontend-extracted-strings.php:28420
 msgid "Support User Alias Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28418
+#: languages/frontend-extracted-strings.php:28422
 msgid "Support User Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28420
+#: languages/frontend-extracted-strings.php:28424
 msgid "Support User Custom Field Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28422
+#: languages/frontend-extracted-strings.php:28426
 msgid "Support User Custom Role Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28424
+#: languages/frontend-extracted-strings.php:28428
 msgid "Support User Default Group Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28426
+#: languages/frontend-extracted-strings.php:28430
 msgid "Support User Details Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28428
+#: languages/frontend-extracted-strings.php:28432
 msgid "Support User External ID Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28430
+#: languages/frontend-extracted-strings.php:28434
 msgid "Support User Group Membership Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28432
+#: languages/frontend-extracted-strings.php:28436
 msgid "Support User Group Membership Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28434
+#: languages/frontend-extracted-strings.php:28438
 msgid "Support User Identity Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28436
+#: languages/frontend-extracted-strings.php:28440
 msgid "Support User Identity Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28438
+#: languages/frontend-extracted-strings.php:28442
 msgid "Support User Identity Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28440
+#: languages/frontend-extracted-strings.php:28444
 msgid "Support User Active Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28442
+#: languages/frontend-extracted-strings.php:28446
 msgid "Support User Last Login Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28444
+#: languages/frontend-extracted-strings.php:28448
 msgid "Support User Merged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28446
+#: languages/frontend-extracted-strings.php:28450
 msgid "Support User Name Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28448
+#: languages/frontend-extracted-strings.php:28452
 msgid "Support User Notes Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28450
+#: languages/frontend-extracted-strings.php:28454
 msgid "Support User Only Private Comments Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28452
+#: languages/frontend-extracted-strings.php:28456
 msgid "Support User Organization Membership Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28454
+#: languages/frontend-extracted-strings.php:28458
 msgid "Support User Organization Membership Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28456
+#: languages/frontend-extracted-strings.php:28460
 msgid "Support User Password Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28458
+#: languages/frontend-extracted-strings.php:28462
 msgid "Support User Photo Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28460
+#: languages/frontend-extracted-strings.php:28464
 msgid "Support User Role Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28462
+#: languages/frontend-extracted-strings.php:28466
 msgid "Support User Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28464
+#: languages/frontend-extracted-strings.php:28468
 msgid "Support User Suspended Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28466
+#: languages/frontend-extracted-strings.php:28470
 msgid "Support User Tags Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28468
+#: languages/frontend-extracted-strings.php:28472
 msgid "Support User Time Zone Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28470
+#: languages/frontend-extracted-strings.php:28474
 msgid "Agent Per Channel Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28472
+#: languages/frontend-extracted-strings.php:28476
 msgid "Agent Work Item Added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28474
+#: languages/frontend-extracted-strings.php:28478
 msgid "Agent Work Item Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28476
+#: languages/frontend-extracted-strings.php:28480
 msgid "Agent Work Item Removed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28478
+#: languages/frontend-extracted-strings.php:28482
 msgid "Agent Maximum Capacity Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28480
+#: languages/frontend-extracted-strings.php:28484
 msgid "Agent Unified Status Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28482
+#: languages/frontend-extracted-strings.php:28486
 msgid "Agent Channel Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28484
+#: languages/frontend-extracted-strings.php:28488
 msgid "Agent Channel Deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28486
+#: languages/frontend-extracted-strings.php:28490
 msgid "Agent Group Membership Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28488
+#: languages/frontend-extracted-strings.php:28492
 msgid "Omnichannel Routing Feature Setting Changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28490
+#: languages/frontend-extracted-strings.php:28494
 msgid "Number of all active assigned conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28492
+#: languages/frontend-extracted-strings.php:28496
 msgid "Number of active assigned conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28494
+#: languages/frontend-extracted-strings.php:28498
 msgid "Number of active assigned conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28496
+#: languages/frontend-extracted-strings.php:28500
 msgid "Number of all active in queue conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28498
+#: languages/frontend-extracted-strings.php:28502
 msgid "Number of active in queue conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28500
+#: languages/frontend-extracted-strings.php:28504
 msgid "Number of active in queue conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28502
+#: languages/frontend-extracted-strings.php:28506
 msgid "Number of all inactive assigned conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28504
+#: languages/frontend-extracted-strings.php:28508
 msgid "Number of inactive assigned conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28506
+#: languages/frontend-extracted-strings.php:28510
 msgid "Number of inactive assigned conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28508
+#: languages/frontend-extracted-strings.php:28512
 msgid "Number of all inactive in queue conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28510
+#: languages/frontend-extracted-strings.php:28514
 msgid "Number of inactive in queue conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28512
+#: languages/frontend-extracted-strings.php:28516
 msgid "Number of inactive in queue conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28514
+#: languages/frontend-extracted-strings.php:28518
 msgid "Average time in queue of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28516
+#: languages/frontend-extracted-strings.php:28520
 msgid "Average time in queue of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28518
+#: languages/frontend-extracted-strings.php:28522
 msgid "Average time in queue of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28520
+#: languages/frontend-extracted-strings.php:28524
 msgid "Longest time in queue of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28522
+#: languages/frontend-extracted-strings.php:28526
 msgid "Longest time in queue of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28524
+#: languages/frontend-extracted-strings.php:28528
 msgid "Longest time in queue of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28526
+#: languages/frontend-extracted-strings.php:28530
 msgid "Average Requester Wait Time of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28528
+#: languages/frontend-extracted-strings.php:28532
 msgid "Average Requester Wait Time of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28530
+#: languages/frontend-extracted-strings.php:28534
 msgid "Average Requester Wait Time of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28532
+#: languages/frontend-extracted-strings.php:28536
 msgid "Longest Requester Wait Time of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28534
+#: languages/frontend-extracted-strings.php:28538
 msgid "Longest Requester Wait Time of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28536
+#: languages/frontend-extracted-strings.php:28540
 msgid "Longest Requester Wait Time of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28538
+#: languages/frontend-extracted-strings.php:28542
 msgid "Average Handle Time of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28540
+#: languages/frontend-extracted-strings.php:28544
 msgid "Average Handle Time of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28542
+#: languages/frontend-extracted-strings.php:28546
 msgid "Average Handle Time of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28544
+#: languages/frontend-extracted-strings.php:28548
 msgid "Longest Handle Time of all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28546
+#: languages/frontend-extracted-strings.php:28550
 msgid "Longest Handle Time of conversations by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28548
+#: languages/frontend-extracted-strings.php:28552
 msgid "Longest Handle Time of conversations by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28550
+#: languages/frontend-extracted-strings.php:28554
 msgid "Average Concurrency across all conversations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28552
+#: languages/frontend-extracted-strings.php:28556
 msgid "Average Concurrency by group"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28554
+#: languages/frontend-extracted-strings.php:28558
 msgid "Average Concurrency by via type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28556
+#: languages/frontend-extracted-strings.php:28560
 msgid "Agent assignment changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28558
+#: languages/frontend-extracted-strings.php:28562
 msgid "Attachment linked to comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28560
+#: languages/frontend-extracted-strings.php:28564
 msgid "Attachment redacted from comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28562
+#: languages/frontend-extracted-strings.php:28566
 msgid "Brand change"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28564
+#: languages/frontend-extracted-strings.php:28568
 msgid "Comment created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28566
+#: languages/frontend-extracted-strings.php:28570
 msgid "Comment made private"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28568
+#: languages/frontend-extracted-strings.php:28572
 msgid "Comment redacted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28570
+#: languages/frontend-extracted-strings.php:28574
 msgid "Custom field changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28572
+#: languages/frontend-extracted-strings.php:28576
 msgid "Custom status changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28574
+#: languages/frontend-extracted-strings.php:28578
 msgid "Description changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28576
+#: languages/frontend-extracted-strings.php:28580
 msgid "External id changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28578
+#: languages/frontend-extracted-strings.php:28582
 msgid "Email CCs changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28580
+#: languages/frontend-extracted-strings.php:28584
 msgid "Followers changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28582
+#: languages/frontend-extracted-strings.php:28586
 msgid "Form changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28584
+#: languages/frontend-extracted-strings.php:28588
 msgid "Group assignment changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28586
+#: languages/frontend-extracted-strings.php:28590
 msgid "Organization changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28588
+#: languages/frontend-extracted-strings.php:28592
 msgid "Priority changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28590
+#: languages/frontend-extracted-strings.php:28594
 msgid "Problem link changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28592
+#: languages/frontend-extracted-strings.php:28596
 msgid "Requester changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28594
+#: languages/frontend-extracted-strings.php:28598
 msgid "Status changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28596
+#: languages/frontend-extracted-strings.php:28600
 msgid "Subject changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28598
+#: languages/frontend-extracted-strings.php:28602
 msgid "Submitter changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28600
+#: languages/frontend-extracted-strings.php:28604
 msgid "Tags changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28602
+#: languages/frontend-extracted-strings.php:28606
 msgid "Task due at changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28604
+#: languages/frontend-extracted-strings.php:28608
 msgid "Ticket created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28606
+#: languages/frontend-extracted-strings.php:28610
 msgid "Ticket marked as spam"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28608
+#: languages/frontend-extracted-strings.php:28612
 msgid "Ticket merged"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28610
+#: languages/frontend-extracted-strings.php:28614
 msgid "Ticket permanently deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28612
+#: languages/frontend-extracted-strings.php:28616
 msgid "Ticket soft deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28614
+#: languages/frontend-extracted-strings.php:28618
 msgid "Ticket type changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28616
+#: languages/frontend-extracted-strings.php:28620
 msgid "SLA policy changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28618
+#: languages/frontend-extracted-strings.php:28622
 msgid "Schedule changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28620
+#: languages/frontend-extracted-strings.php:28624
 msgid "OLA policy changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28622
+#: languages/frontend-extracted-strings.php:28626
 msgid "Ticket undeleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28624
+#: languages/frontend-extracted-strings.php:28628
 msgid "CSAT requested"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28626
+#: languages/frontend-extracted-strings.php:28630
 msgid "CSAT received"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28628
+#: languages/frontend-extracted-strings.php:28632
 msgid "Next SLA breach changed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28630
+#: languages/frontend-extracted-strings.php:28634
 msgid "Message added"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28632
+#: languages/frontend-extracted-strings.php:28636
 msgid "Tags (comma separated)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28634
+#: languages/frontend-extracted-strings.php:28638
 msgid "Internal"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28636
+#: languages/frontend-extracted-strings.php:28640
 msgid "Author User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28638
+#: languages/frontend-extracted-strings.php:28642
 msgid "Page number to fetch. Defaults to 1."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28640
+#: languages/frontend-extracted-strings.php:28644
 msgid "Records per page. Defaults to 100 (max 100)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28642
+#: languages/frontend-extracted-strings.php:28646
 msgid "Enter a Zendesk search query, e.g. \"status:open priority:high\"."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28644
+#: languages/frontend-extracted-strings.php:28648
 msgid "Organization Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28646
+#: languages/frontend-extracted-strings.php:28650
 msgid "Domain Names (comma separated)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28648
+#: languages/frontend-extracted-strings.php:28652
 msgid "End User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28650
+#: languages/frontend-extracted-strings.php:28654
 msgid "Urgent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28652
+#: languages/frontend-extracted-strings.php:28656
 msgid "Hold"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28654
+#: languages/frontend-extracted-strings.php:28658
 msgid "Solved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28656
+#: languages/frontend-extracted-strings.php:28660
 msgid "Incident"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28658
+#: languages/frontend-extracted-strings.php:28662
 msgid "Problem"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28660
+#: languages/frontend-extracted-strings.php:28664
 msgid "Requester Email"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28662
+#: languages/frontend-extracted-strings.php:28666
 msgid "Requester Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28664
+#: languages/frontend-extracted-strings.php:28668
 msgid "Ticket Form"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28666
+#: languages/frontend-extracted-strings.php:28670
 msgid "Failed to fetch tickets"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28668
+#: languages/frontend-extracted-strings.php:28672
 msgid "Failed to fetch organizations"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28670
+#: languages/frontend-extracted-strings.php:28674
 msgid "Failed to fetch ticket forms"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28672
+#: languages/frontend-extracted-strings.php:28676
 msgid "Enable API token access in <a target=\"_blank\" class=\"text-blue-600 underline\" rel=\"noopener noreferrer nofollow\" href=\"https://support.zendesk.com/hc/en-us/articles/4408889192858\">Zendesk Admin Center → Apps and integrations → Zendesk API</a>, then generate a token. Use the agent email and the API token below."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28674
+#: languages/frontend-extracted-strings.php:28678
 msgid "Enter only the subdomain part. If your URL is https://yourcompany.zendesk.com, enter \"yourcompany\""
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28676
+#: languages/frontend-extracted-strings.php:28680
 msgid "Subdomain"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28678
+#: languages/frontend-extracted-strings.php:28682
 msgid "yourcompany"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28680
+#: languages/frontend-extracted-strings.php:28684
 msgid "Create a Lead"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28682
+#: languages/frontend-extracted-strings.php:28686
 msgid "Create Vendor"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28684
+#: languages/frontend-extracted-strings.php:28688
 msgid "Update Vendor"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28686
+#: languages/frontend-extracted-strings.php:28690
 msgid "Create Quote"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28688
+#: languages/frontend-extracted-strings.php:28692
 msgid "Update Quote"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28690
+#: languages/frontend-extracted-strings.php:28694
 msgid "Create Purchase Order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28692
+#: languages/frontend-extracted-strings.php:28696
 msgid "Update Purchase Order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28694
+#: languages/frontend-extracted-strings.php:28698
 msgid "Create Module Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28696
+#: languages/frontend-extracted-strings.php:28700
 msgid "Update Module Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28698
+#: languages/frontend-extracted-strings.php:28702
 msgid "Delete Module Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28700
+#: languages/frontend-extracted-strings.php:28704
 msgid "Select a layout to view its stages."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28702
+#: languages/frontend-extracted-strings.php:28706
 msgid "Select Layout"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28704
+#: languages/frontend-extracted-strings.php:28708
 msgid "Select a layout"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28706
+#: languages/frontend-extracted-strings.php:28710
 msgid "Select a Stages for Deal. If none appear, there are no stages for that layout."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28708
+#: languages/frontend-extracted-strings.php:28712
 msgid "Select a Stage"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28710
+#: languages/frontend-extracted-strings.php:28714
 msgid "Deals Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28712
+#: languages/frontend-extracted-strings.php:28716
 msgid "Product Name or ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28714
+#: languages/frontend-extracted-strings.php:28718
 msgid "List Price"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28716
+#: languages/frontend-extracted-strings.php:28720
 #: pro/backend/app/src/Integrations/SureCart/SureCartHelper.php:40
 #: pro/backend/app/src/Integrations/SureCart/SureCartHelper.php:135
 msgid "Product Description"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28718
+#: languages/frontend-extracted-strings.php:28722
 msgid "Quantity in Stock"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28720
+#: languages/frontend-extracted-strings.php:28724
 msgid "Total After Discount"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28722
+#: languages/frontend-extracted-strings.php:28726
 msgid "Total (Net)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28724
+#: languages/frontend-extracted-strings.php:28728
 msgid "Product Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28726
+#: languages/frontend-extracted-strings.php:28730
 msgid "Invoice Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28728
+#: languages/frontend-extracted-strings.php:28732
 msgid "Select the vendor for this purchase order."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28730
+#: languages/frontend-extracted-strings.php:28734
 msgid "Select Vendor"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28732
+#: languages/frontend-extracted-strings.php:28736
 msgid "Select a vendor"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28734
+#: languages/frontend-extracted-strings.php:28738
 msgid "Purchase Order Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28736
+#: languages/frontend-extracted-strings.php:28740
 msgid "Quote Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28738
+#: languages/frontend-extracted-strings.php:28742
 msgid "Select the account for this sales order."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28740
+#: languages/frontend-extracted-strings.php:28744
 msgid "Sales Order Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28742
+#: languages/frontend-extracted-strings.php:28746
 msgid "Vendor Fields"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28744
+#: languages/frontend-extracted-strings.php:28748
 msgid "You can find your OAuth credentials in <a target=\"_blank\" class=\"text-blue-600 underline\" rel=\"noopener noreferrer nofollow\" href=\"https://api-console.zoho.com/\">Zoho API Console</a>"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28746
+#: languages/frontend-extracted-strings.php:28750
 msgid "Select the deal you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28748
+#: languages/frontend-extracted-strings.php:28752
 msgid "Select Deal"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28750
+#: languages/frontend-extracted-strings.php:28754
 msgid "Select the invoice you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28752
+#: languages/frontend-extracted-strings.php:28756
 msgid "Select the product you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28754
+#: languages/frontend-extracted-strings.php:28758
 msgid "Select Product"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28756
+#: languages/frontend-extracted-strings.php:28760
 msgid "Select the purchase order you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28758
+#: languages/frontend-extracted-strings.php:28762
 msgid "Select Purchase Order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28760
+#: languages/frontend-extracted-strings.php:28764
 msgid "Select a purchase order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28762
+#: languages/frontend-extracted-strings.php:28766
 msgid "Select the quote you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28764
+#: languages/frontend-extracted-strings.php:28768
 msgid "Select Quote"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28766
+#: languages/frontend-extracted-strings.php:28770
 msgid "Select a quote"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28768
+#: languages/frontend-extracted-strings.php:28772
 msgid "Select the sales order you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28770
+#: languages/frontend-extracted-strings.php:28774
 msgid "Select Sales Order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28772
+#: languages/frontend-extracted-strings.php:28776
 msgid "Select a sales order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28774
+#: languages/frontend-extracted-strings.php:28778
 msgid "Select the vendor you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28776
+#: languages/frontend-extracted-strings.php:28780
 msgid "Create Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28778
+#: languages/frontend-extracted-strings.php:28782
 msgid "Update Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28780
+#: languages/frontend-extracted-strings.php:28784
 msgid "Delete Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28782
+#: languages/frontend-extracted-strings.php:28786
 msgid "List Projects"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28784
+#: languages/frontend-extracted-strings.php:28788
 msgid "Create Milestone"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28786
+#: languages/frontend-extracted-strings.php:28790
 msgid "Create Tasklist"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28788
+#: languages/frontend-extracted-strings.php:28792
 msgid "Select the portal where you want to create the milestone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28790
+#: languages/frontend-extracted-strings.php:28794
 msgid "Portal ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28792
+#: languages/frontend-extracted-strings.php:28796
 msgid "Select the project where you want to create the milestone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28794
+#: languages/frontend-extracted-strings.php:28798
 msgid "Enter the title for the milestone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28796
+#: languages/frontend-extracted-strings.php:28800
 msgid "Enter the milestone start date in MM-DD-YYYY format (e.g., 12-20-2025)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28798
+#: languages/frontend-extracted-strings.php:28802
 msgid "Enter the milestone end date in MM-DD-YYYY format (e.g., 12-31-2025)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28800
+#: languages/frontend-extracted-strings.php:28804
 msgid "Select the owner of the milestone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28802
+#: languages/frontend-extracted-strings.php:28806
 msgid "Select the flag type for the milestone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28804
+#: languages/frontend-extracted-strings.php:28808
 msgid "Select the portal where you want to create the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28806
+#: languages/frontend-extracted-strings.php:28810
 msgid "Select the owner of the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28808
+#: languages/frontend-extracted-strings.php:28812
 msgid "Enter the project name."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28810
+#: languages/frontend-extracted-strings.php:28814
 msgid "Project Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28812
+#: languages/frontend-extracted-strings.php:28816
 msgid "Enter a description for the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28814
+#: languages/frontend-extracted-strings.php:28818
 msgid "Project Description"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28816
+#: languages/frontend-extracted-strings.php:28820
 msgid "Enter the project start date (e.g., 2025-12-20)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28818
+#: languages/frontend-extracted-strings.php:28822
 msgid "Enter the project end date (e.g., 2025-12-31)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28820
+#: languages/frontend-extracted-strings.php:28824
 msgid "Select whether the project is strict or not."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28822
+#: languages/frontend-extracted-strings.php:28826
 msgid "Strict Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28824
+#: languages/frontend-extracted-strings.php:28828
 msgid "Strict"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28826
+#: languages/frontend-extracted-strings.php:28830
 msgid "Not Strict"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28828
+#: languages/frontend-extracted-strings.php:28832
 msgid "Select the group for the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28830
+#: languages/frontend-extracted-strings.php:28834
 msgid "Select the budget type for the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28832
+#: languages/frontend-extracted-strings.php:28836
 msgid "Budget Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28834
+#: languages/frontend-extracted-strings.php:28838
 msgid "Based on Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28836
+#: languages/frontend-extracted-strings.php:28840
 msgid "Based on Milestone"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28838
+#: languages/frontend-extracted-strings.php:28842
 msgid "Based on Task"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28840
+#: languages/frontend-extracted-strings.php:28844
 msgid "Based on User"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28842
+#: languages/frontend-extracted-strings.php:28846
 msgid "Enter the budgeted hours in HH:MM format (e.g., 22:00 for 22 hours)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28844
+#: languages/frontend-extracted-strings.php:28848
 msgid "Budgeted Hours"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28846
+#: languages/frontend-extracted-strings.php:28850
 msgid "Enter the threshold hours in HH:MM format (e.g., 27:00)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28848
+#: languages/frontend-extracted-strings.php:28852
 msgid "Threshold Hours"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28850
+#: languages/frontend-extracted-strings.php:28854
 msgid "Select the billing method for the project."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28852
+#: languages/frontend-extracted-strings.php:28856
 msgid "Billing Method"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28854
+#: languages/frontend-extracted-strings.php:28858
 msgid "Based on Project Hours"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28856
+#: languages/frontend-extracted-strings.php:28860
 msgid "Based on Staff Hours"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28858
+#: languages/frontend-extracted-strings.php:28862
 msgid "Enter the project rate per hour."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28860
+#: languages/frontend-extracted-strings.php:28864
 msgid "Rate Per Hour"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28862
+#: languages/frontend-extracted-strings.php:28866
 msgid "Enter the currency code (e.g., USD, EUR). Must be at most 3 characters long."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28864
+#: languages/frontend-extracted-strings.php:28868
 msgid "Select the portal where you want to create the task."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28866
+#: languages/frontend-extracted-strings.php:28870
 msgid "Select the project where you want to create the task."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28868
+#: languages/frontend-extracted-strings.php:28872
 msgid "Enter the task name."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28870
+#: languages/frontend-extracted-strings.php:28874
 msgid "Enter the task description."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28872
+#: languages/frontend-extracted-strings.php:28876
 msgid "Enter the task start date (e.g., 2025-12-20)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28874
+#: languages/frontend-extracted-strings.php:28878
 msgid "Enter the task end date (e.g., 2025-12-31)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28876
+#: languages/frontend-extracted-strings.php:28880
 msgid "Select the tasklist for the task."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28878
+#: languages/frontend-extracted-strings.php:28882
 msgid "Tasklist ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28880
+#: languages/frontend-extracted-strings.php:28884
 msgid "Select the person responsible for the task."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28882
+#: languages/frontend-extracted-strings.php:28886
 msgid "Person Responsible (Owner ID)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28884
+#: languages/frontend-extracted-strings.php:28888
 msgid "Select the priority for the task."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28886
+#: languages/frontend-extracted-strings.php:28890
 msgid "Select the portal where you want to create the tasklist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28888
+#: languages/frontend-extracted-strings.php:28892
 msgid "Select the project where you want to create the tasklist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28890
+#: languages/frontend-extracted-strings.php:28894
 msgid "Enter the name for the tasklist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28892
+#: languages/frontend-extracted-strings.php:28896
 msgid "Select the flag type for the tasklist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28894
+#: languages/frontend-extracted-strings.php:28898
 msgid "Select the milestone for the tasklist."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28896
+#: languages/frontend-extracted-strings.php:28900
 msgid "Milestone ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28898
+#: languages/frontend-extracted-strings.php:28902
 msgid "Select the portal where the project is located."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28900
+#: languages/frontend-extracted-strings.php:28904
 msgid "Select the project you want to delete."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28902
+#: languages/frontend-extracted-strings.php:28906
 msgid "US (com)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28904
+#: languages/frontend-extracted-strings.php:28908
 msgid "AU (com.au)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28906
+#: languages/frontend-extracted-strings.php:28910
 msgid "EU (eu)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28908
+#: languages/frontend-extracted-strings.php:28912
 msgid "IN (in)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28910
+#: languages/frontend-extracted-strings.php:28914
 msgid "CN (com.cn)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28912
+#: languages/frontend-extracted-strings.php:28916
 msgid "Select Domain"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28914
+#: languages/frontend-extracted-strings.php:28918
 msgid "Select the portal to list projects from."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28916
+#: languages/frontend-extracted-strings.php:28920
 msgid "Select the project you want to update."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28918
+#: languages/frontend-extracted-strings.php:28922
 msgid "Select Project"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28920
+#: languages/frontend-extracted-strings.php:28924
 msgid "Create a Meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28922
+#: languages/frontend-extracted-strings.php:28926
 msgid "Get a Meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28924
+#: languages/frontend-extracted-strings.php:28928
 msgid "Get Many Meetings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28926
+#: languages/frontend-extracted-strings.php:28930
 msgid "Send Chat Message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28928
+#: languages/frontend-extracted-strings.php:28932
 msgid "Create Webinar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28930
+#: languages/frontend-extracted-strings.php:28934
 msgid "**Note**: A webinar subscription is required to use this feature."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28932
+#: languages/frontend-extracted-strings.php:28936
 msgid "Meeting Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28934
+#: languages/frontend-extracted-strings.php:28938
 msgid "Meeting Updated"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28936
+#: languages/frontend-extracted-strings.php:28940
 msgid "Meeting Ended"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28938
+#: languages/frontend-extracted-strings.php:28942
 msgid "Participant Joined waiting room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28940
+#: languages/frontend-extracted-strings.php:28944
 msgid "Participant Joined Meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28942
+#: languages/frontend-extracted-strings.php:28946
 msgid "Participant Left Meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28944
+#: languages/frontend-extracted-strings.php:28948
 msgid "Webinar Created"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28946
+#: languages/frontend-extracted-strings.php:28950
 msgid "Webinar Started"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28948
+#: languages/frontend-extracted-strings.php:28952
 msgid "Webinar Ended"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28950
+#: languages/frontend-extracted-strings.php:28954
 msgid "Member Joined Chat"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28952
+#: languages/frontend-extracted-strings.php:28956
 msgid "Member Left Chat"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28954
+#: languages/frontend-extracted-strings.php:28958
 msgid "Recording started"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28956
+#: languages/frontend-extracted-strings.php:28960
 msgid "Recording Completed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28958
+#: languages/frontend-extracted-strings.php:28962
 msgid "Meeting title displayed to participants."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28960
+#: languages/frontend-extracted-strings.php:28964
 msgid "Enter the meeting start time here. To set the meeting time as GMT, the format should be YYYY-MM-DDTHH:mm:ssZ. E.g. 2024-06-31T12:02:00Z."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28962
+#: languages/frontend-extracted-strings.php:28966
 msgid "Length of the meeting in minutes (e.g., 30, 60, 90)."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28964
+#: languages/frontend-extracted-strings.php:28968
 msgid "IANA timezone (e.g., America/New_York). Leave empty to use your Zoom account timezone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28966
+#: languages/frontend-extracted-strings.php:28970
 msgid "Optional passcode required to join the meeting. Password can only have a maximum 10 characters"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28968
+#: languages/frontend-extracted-strings.php:28972
 msgid "Short description shown in calendar invites and meeting details."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28970
+#: languages/frontend-extracted-strings.php:28974
 msgid "Agenda"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28972
+#: languages/frontend-extracted-strings.php:28976
 msgid "Start recording automatically when the meeting begins. Choose where to save recordings."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28974
+#: languages/frontend-extracted-strings.php:28978
 msgid "Auto Recording"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28976
+#: languages/frontend-extracted-strings.php:28980
 msgid "Local"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28978
+#: languages/frontend-extracted-strings.php:28982
 msgid "Select how registration requests are approved."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28980
+#: languages/frontend-extracted-strings.php:28984
 msgid "Registrant Approval"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28982
+#: languages/frontend-extracted-strings.php:28986
 msgid "Allowed audio options for participants."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28984
+#: languages/frontend-extracted-strings.php:28988
 msgid "VoIP"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28986
+#: languages/frontend-extracted-strings.php:28990
 msgid "Telephony"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28988
+#: languages/frontend-extracted-strings.php:28992
 msgid "3rd Party"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28990
+#: languages/frontend-extracted-strings.php:28994
 msgid "Both VoIP and Telephony"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28992
+#: languages/frontend-extracted-strings.php:28996
 msgid "Automatically turn on participant video when they join."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28994
+#: languages/frontend-extracted-strings.php:28998
 msgid "Start with participant video on"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28996
+#: languages/frontend-extracted-strings.php:29000
 msgid "Mute participants as soon as they join the meeting."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:28998
+#: languages/frontend-extracted-strings.php:29002
 msgid "Mute Participants Upon Entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29000
+#: languages/frontend-extracted-strings.php:29004
 msgid "Allow participants to join before the host enters the meeting."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29002
+#: languages/frontend-extracted-strings.php:29006
 msgid "Join Before Host"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29004
+#: languages/frontend-extracted-strings.php:29008
 msgid "Place participants in a waiting room until admitted by the host."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29006
+#: languages/frontend-extracted-strings.php:29010
 msgid "Waiting Room"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29008
+#: languages/frontend-extracted-strings.php:29012
 msgid "Automatically turn on panelist video when they join."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29010
+#: languages/frontend-extracted-strings.php:29014
 msgid "Start Panelist Video"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29012
+#: languages/frontend-extracted-strings.php:29016
 msgid "Enable Practice Session."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29014
+#: languages/frontend-extracted-strings.php:29018
 msgid "Enable Practice Session"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29016
+#: languages/frontend-extracted-strings.php:29020
 msgid "Show share button in the webinar."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29018
+#: languages/frontend-extracted-strings.php:29022
 msgid "Show Share Button"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29020
+#: languages/frontend-extracted-strings.php:29024
 msgid "Allow participants to join from multiple devices."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29022
+#: languages/frontend-extracted-strings.php:29026
 msgid "Allow Multiple Devices"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29024
+#: languages/frontend-extracted-strings.php:29028
 msgid "Only allow authenticated users to join."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29026
+#: languages/frontend-extracted-strings.php:29030
 msgid "Only Authenticated Users"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29028
+#: languages/frontend-extracted-strings.php:29032
 msgid "Send email notifications to registrants."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29030
+#: languages/frontend-extracted-strings.php:29034
 msgid "Registrants Email Notification"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29032
+#: languages/frontend-extracted-strings.php:29036
 msgid "Choose an existing Zoom meeting."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29034
+#: languages/frontend-extracted-strings.php:29038
 msgid "Select Meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29036
+#: languages/frontend-extracted-strings.php:29040
 msgid "Search or select a meeting"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29038
+#: languages/frontend-extracted-strings.php:29042
 msgid "Choose occurrence ID to remove a single occurrence. Leave this field empty to remove all occurrences."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29040
+#: languages/frontend-extracted-strings.php:29044
 msgid "Occurrence ID"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29042
+#: languages/frontend-extracted-strings.php:29046
 msgid "Search or select an occurrence"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29044
+#: languages/frontend-extracted-strings.php:29048
 msgid "Notify host and alternative host about the meeting cancellation via email."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29046
+#: languages/frontend-extracted-strings.php:29050
 msgid "Schedule Reminder"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29048
+#: languages/frontend-extracted-strings.php:29052
 msgid "Limit the type of meetings to retrieve. Options are Live, Scheduled, and Upcoming."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29050
+#: languages/frontend-extracted-strings.php:29054
 msgid "Select whether to target a channel or a contact."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29052
+#: languages/frontend-extracted-strings.php:29056
 msgid "Target Type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29054
+#: languages/frontend-extracted-strings.php:29058
 msgid "Select target type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29056
+#: languages/frontend-extracted-strings.php:29060
 msgid "Select a channel."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29058
+#: languages/frontend-extracted-strings.php:29062
 msgid "Channels"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29060
+#: languages/frontend-extracted-strings.php:29064
 msgid "Select a contact."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29062
+#: languages/frontend-extracted-strings.php:29066
 msgid "Enter the message to send."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:29064
+#: languages/frontend-extracted-strings.php:29068
 msgid "Type your message"
 msgstr ""
 
