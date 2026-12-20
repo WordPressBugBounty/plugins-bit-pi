@@ -37,7 +37,7 @@ final class MailServices
         $validator = new Validator();
         $rules = [
             'fromEmail' => ['required', 'email'],
-            'toEmail'   => ['required', 'email'],
+            'toEmail'   => ['required'],
             'fromName'  => ['required'],
             'subject'   => ['required'],
             'body'      => ['required'],
@@ -50,6 +50,12 @@ final class MailServices
         }
 
         $to = $this->arrayToString($fields['toEmail']);
+
+        foreach (array_filter(array_map('trim', explode(',', $to))) as $email) {
+            if (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
+                return Utility::formatResponseData(422, $fields, ['toEmail' => [__('The toEmail must be a valid email address', 'bit-pi')]]);
+            }
+        }
         $headers = $this->buildMailHeaders($fields);
         $attachments = $this->sanitizeAttachments($fields['attachments']);
 

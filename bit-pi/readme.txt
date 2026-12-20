@@ -4,7 +4,7 @@ Tags: Automation, Google Sheets, AI Agent, ChatGPT, Webhooks
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.35.1
+Stable tag: 1.36.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -510,6 +510,60 @@ For full details on what data is sent, when it is sent, and each service's Terms
 [Complete External Services Documentation](https://github.com/Bit-Apps-Pro/bit-pi-wordpress-plugin/blob/main/external-services.md)
 
 == Changelog ==
+
+= v1.36.1 (Dec 20, 2026) =
+
+* **Fixes**:
+  * Fixed Amelia's Watch Submission trigger never firing.
+
+= v1.36.0 (Dec 20, 2026) =
+
+* **Triggers (1155)**:
+  * Chargebee (261)
+  * Intercom (114)
+  * Square (83)
+  * SendPulse (70)
+  * PayPal (64)
+  * Paddle (61)
+  * Jira (53)
+  * DoubleScale CRM (47)
+  * Linear (46)
+  * Crisp (39)
+  * Cal.com (37)
+  * Resend (37)
+  * Attio (34)
+  * Amelia Booking (33)
+  * Kommo (32)
+  * Help Scout (29)
+  * Basecamp (16)
+  * Cart Rebound (15)
+  * Zoho Campaigns (15)
+  * Bookit (13)
+  * Hugging Face (11)
+  * Mailgun (08)
+  * Postmark (06)
+  * Zoho Invoice (06)
+  * Acuity Scheduling (05)
+  * TablePress (05)
+  * Hunter (04)
+  * Zoho Mail (04)
+  * Supabase (03)
+  * Freshdesk (02)
+  * Gumroad (01)
+  * NiroHelp (01)
+
+* **Actions (135)**:
+  * Amelia Booking (37)
+  * DoubleScale CRM (37)
+  * Bookit (25)
+  * Cart Rebound (20)
+  * TablePress (16)
+
+* **Improvements**:
+  * Reduced integration logo sizes for faster loading.
+
+* **Fixes**:
+  * Fixed Mail's Send Email action rejecting multiple comma-separated To recipients.
 
 = v1.35.1 (Dec 10, 2026) =
 

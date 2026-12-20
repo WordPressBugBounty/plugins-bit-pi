@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'bitapps/pi',
-        'pretty_version' => '1.35.1',
-        'version' => '1.35.1.0',
-        'reference' => '7eae96db13f36efb6ea36a5ecf1d11a7c8cfa93e',
+        'pretty_version' => '1.36.1',
+        'version' => '1.36.1.0',
+        'reference' => '5a1eceded3c41261dd701c449609e7cba32f55e8',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'bitapps/pi' => array(
-            'pretty_version' => '1.35.1',
-            'version' => '1.35.1.0',
-            'reference' => '7eae96db13f36efb6ea36a5ecf1d11a7c8cfa93e',
+            'pretty_version' => '1.36.1',
+            'version' => '1.36.1.0',
+            'reference' => '5a1eceded3c41261dd701c449609e7cba32f55e8',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
